@@ -1,0 +1,134 @@
+# negscope
+
+Two models are scored on the same candidates, and the benchmark kept only the negatives that pass an eligibility rule: an annotation-depth threshold, a degree filter, a review-status cutoff. Which conclusions about the comparison does the rule leave open? negscope answers this for AUROC pooled over a fixed set of positives. It takes the scores, the labels, each negative's eligibility and, optionally, the target's negative counts or row weights, tiers and resampling units. It writes a report of the accompanying paper's quantities:
+
+- **Eligible negatives only (region O):** Δ_O, the identification interval for the target difference and the break-even regional difference c\*.
+- **A scored sample of excluded negatives too (region U):** the measured regional difference Δ_U, the target difference Δ_target and its gap from Δ_O.
+
+Evaluation defined per query (MRR, Hits@k, per-user or per-topic metrics) is outside its scope. ScopeCard covers that case; it audits a benchmark release against a declared target without any scores.
+
+## Status
+
+Version 0.1.0, prototype (2 December 2026). The metric code is copied unchanged from the paper's post hoc average-precision check, where it had reproduced the reported AUROC values of all three domains. `validation/` reproduces the paper's tables through the command line (see below).
+
+## Install
+
+```bash
+pip install .               # needs numpy only
+pip install ".[parquet]"    # also reads Parquet (pandas, pyarrow)
+pip install ".[test]"       # pytest and scikit-learn for the tests
+```
+
+## Use
+
+```bash
+negscope compare scores.tsv --label y --score-a model_a --score-b model_b \
+    --eligible eligible --cluster gene --out report
+```
+
+This writes `report.md` (the report), `report.tsv` (one row per comparison, full precision) and `report.json` (every value, including the denominators). Without `--out` the report goes to standard output. `negscope selftest` runs the built-in checks. `examples/make_toy.py` writes a synthetic table in which the rule hides a reversal; `examples/toy_report.md` is its report.
+
+From Python:
+
+```python
+from negscope import compare
+res = compare(frame, label="y", score_a="model_a", score_b="model_b",
+              eligible="eligible", cluster="gene", bootstrap=2000, seed=1)
+res["D_O"], res["D_target"]
+print(res.to_markdown())
+```
+
+### Input
+
+One row per candidate (positive or negative), in CSV or TSV, optionally gzipped, or Parquet. Empty cells, `NA`, `NaN`, `None` and `null` count as missing.
+
+| Option | Column | Notes |
+|---|---|---|
+| `--label` | 1 for positives, 0 for negatives | true/false, yes/no and pos/neg also work; any other value is left out and counted |
+| `--score-a`, `--score-b` | each model's score, higher meaning more likely positive | a row without both scores is left out and counted; orientation is not inferred |
+| `--eligible` | for negatives: 1, true, yes, O or eligible if the rule keeps it; 0, false, no, U or excluded if it excludes it | required for every scored negative, ignored for positives |
+| `--weight` | optional non-negative row weights, e.g. inverse inclusion probabilities | |
+| `--tier` | optional tier of each eligible negative | gives h |
+| `--by` | optional group, e.g. a split | each group is compared on its own, then averaged |
+| `--cluster`, or `--endpoints C1 C2` | the resampling unit, or the two entities of a pair | gives bootstrap intervals |
+
+Δ = AUROC(A) − AUROC(B), with tied scores counted as one half.
+
+### Where W comes from
+
+W is the target's excluded share of negatives, and every reading below depends on it. The report therefore states its source and lists the denominators.
+
+- **`--target-counts ELIGIBLE EXCLUDED`:** W = excluded / (eligible + excluded), held fixed in every bootstrap replicate. Each region's scored rows stand for the region at its target share.
+- **`--target-w W`:** the share alone, when the counts are not available.
+- **Neither:** W is the excluded share of the scored negatives, weighted by `--weight` if given. This is right only when the scored negatives are a uniform sample of the target's negatives, or are weighted to it.
+
+The paper's protein-interaction target shows why the source matters. Its analysis scored 10,000 negatives from each region, so excluded negatives are 50% of the sample. In the target, with 2,733,253 eligible and 31,613,886 excluded pairs, they are 92.04%. The report lists:
+
+- the rows scored and the rows left out, by reason;
+- the rows' own excluded share;
+- the target counts, when given;
+- the W used.
+
+It warns when the rows' share and the target's differ by 0.05 or more.
+
+### What the report says
+
+1. **The eligible region.** Each model's AUROC on O, and Δ_O.
+2. **What O can settle,** without any excluded scores:
+   - **The identification interval** [(1 − W)Δ_O − W, (1 − W)Δ_O + W] for Δ_target. It lets the excluded-region difference take any value and is not a confidence interval. For 0 ≤ W < 1 it excludes zero, so that one model leads on the target whatever the excluded region holds, exactly when |Δ_O| > W/(1 − W). At equality one endpoint is zero: that model cannot trail, but a tie is allowed, and the report says so. For W ≥ 1/2 the interval always contains zero, and W ≤ 1/2 alone certifies nothing. With target counts the endpoints are computed as (n_O Δ_O ∓ n_U)/(n_O + n_U), and an endpoint within 10⁻¹² of zero is set to zero, so rounding error cannot turn a tie into a lead.
+   - **c\* = |Δ_O|/W.** The sign of Δ_O persists whenever the regional difference c = |Δ_U − Δ_O| is below c\*.
+   - **h (with `--tier`).** The largest deviation of a tier's Δ from Δ_O. It is a reference scale set by the chosen tiers, not a bound on the excluded region.
+3. **The excluded region, measured** (when excluded negatives are scored):
+   - Δ_U and Δ_target = (1 − W)Δ_O + WΔ_U, which is exact for AUROC;
+   - the regional term W(Δ_U − Δ_O) = Δ_target − Δ_O, together with c and the ratio Δ_target/Δ_O;
+   - the paper's two prespecified labels: the four-way outcome (reversal, shrinkage, amplification or stable) and the ratio reading;
+   - how much label error among the scored negatives would cancel the regional term.
+4. **Average precision** (`--ap` or `--ap-share PI`). AP at one positive share in O, U and the target, and G_AP = ΔAP_target − ΔAP_O. AP is not linear in the negative mixture, so the interval, c\* and h apply to AUROC only.
+
+With `--weight`, the report also gives Δ_O with unit weights, as sampled. The difference from the weighted Δ_O is the second term of the paper's equation (2): the benchmark's weighting inside O.
+
+### Intervals
+
+Intervals are 95% percentiles of a bootstrap over the given units.
+
+- **`--cluster`:** each replicate draws as many units as the input holds, with replacement. A row's weight is its unit's draw count.
+- **`--endpoints`:** each entity gets a Poisson(1) weight, and a pair gets the product of its two entities' weights.
+- **Units:** they come from every input row, including rows that a comparison leaves out. Comparisons made from one table with one seed therefore share their replicates.
+- **Redraws:** a replicate in which the positives, O or a measured U receive no weight is drawn again, and the report counts it.
+- **Groups:** with `--by`, the k-th group draws from `numpy.random.default_rng([seed, k])`. The intervals of the means come from replicate-wise means.
+
+The intervals describe variability among the resampled units. They do not cover candidates that were never scored.
+
+## Reproducing the paper's tables
+
+`validation/` rebuilds each domain's input table from the archived data and runs `negscope compare` once per comparison. It then sets every number in the report against the value recorded when the paper's tables were made. Table numbers refer to the manuscript of 2 December 2026. The scripts and their results are described in [validation/README.md](validation/README.md).
+
+| Domain | Tables | Checks | Agreement |
+|---|---|---|---|
+| Variant effects | Table 4, Supplementary Tables 1 and 5 | 800 | all; largest difference 2.2 × 10⁻¹⁶ |
+| Protein interactions | Extended Data Table 4, Supplementary Table 5 | 192 | all; every number identical |
+| Modification sites | Table 1(C), Extended Data Tables 2 and 3, Supplementary Table 5 | 1,376 | all point values to the digits recorded, and every displayed value; intervals to Monte Carlo error |
+
+The modification-site intervals were first computed from one random stream running through all tasks and splits. negscope draws each split from its own generator, so those intervals can agree only to Monte Carlo error. Their endpoints differ from the recorded ones by a median of 1.5% of the interval's width (largest 7.7%).
+
+## Limits
+
+- **Pooled AUROC over a fixed set of positives.** The positives are the same rows in O, U and the target. Rules that also change the positives, and per-query metrics, are outside the model.
+- **Eligibility is an input.** The tool does not infer the rule.
+- **No knowledge of unscored candidates.** The identification interval and c\* say what unscored excluded negatives could do. Only scoring a sample of them gives Δ_U.
+- **h is not a bound.** It depends on the tiers chosen.
+- **Label error is a worst-case bound.** It is reported separately from the intervals.
+
+## Tests
+
+```bash
+python -m pytest -q tests
+```
+
+- `test_metrics.py`: AUROC and AP against scikit-learn on weighted data with ties, at fixed positive shares and in mixtures.
+- `test_core.py`: the identity for Δ_target, the interval endpoints and the boundary |Δ_O| = W/(1 − W), where a tie is allowed, h, fixed W, weights as duplicated rows, rows left out, the spellings of eligibility, input errors, shared replicates, group seeds and redraws.
+- `test_cli.py`: files in and reports out (TSV, gzipped CSV and Parquet give one answer), groups, target counts, endpoints, the report at the boundary and just above it, exit code 2 on input errors, and output on a console that cannot print Unicode.
+
+## Licence
+
+MIT (see `LICENSE`).

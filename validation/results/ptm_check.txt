@@ -1,0 +1,5 @@
+PTM (Table 1(C), Extended Data Tables 2 and 3, Supplementary Table 5): 1376 checks, 0 failed (negscope 0.1.0)
+  equal        192 checks, 0 failed
+  relative     232 checks, 0 failed, largest 3.56e-06 (tolerance at most 1e-05)
+  interval width   656 checks, 0 failed, largest 0.0766 (tolerance at most 0.15)
+  absolute     296 checks, 0 failed, largest 2.01e-16 (tolerance at most 1e-12)

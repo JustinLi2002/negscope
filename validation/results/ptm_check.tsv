@@ -1,0 +1,1377 @@
+case	quantity	negscope	recorded	measure	value	tolerance	ok
+phosphorylation_st	input rows	322236	322236	equal			True
+phosphorylation_st	base read back exactly	True	True	equal			True
+phosphorylation_st	aug read back exactly	True	True	equal			True
+phosphorylation_st	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+phosphorylation_st split 0	n_pos	18886	18886	equal			True
+phosphorylation_st split 0	n_O	51426	51426	equal			True
+phosphorylation_st split 0	n_U	38755	38755	equal			True
+phosphorylation_st split 0	proteins	1343	1343	equal			True
+phosphorylation_st split 0	W_R	0.4297468424612723	0.429746842461	relative	6.337166001755227e-13	1e-11	True
+phosphorylation_st split 0	delta_O	0.031464108210764286	0.0314641082108	relative	1.1350865781459387e-12	1e-11	True
+phosphorylation_st split 0	delta_U	-0.09859081151720972	-0.0985908115172	relative	9.853303077615252e-14	1e-11	True
+phosphorylation_st split 0	c	0.130054919727974	0.130054919728	relative	1.9996916999553653e-13	1e-11	True
+phosphorylation_st split 0	delta_R	-0.024426582888886772	-0.0244265828889	relative	5.415821479397633e-13	1e-11	True
+phosphorylation_st split 0	c_star	0.073215449427298	0.0732154	relative	6.750942835045734e-07	1e-05	True
+phosphorylation_st split 0	h (3 tiers)	0.023236055963081426	0.0232361	relative	1.8951940546603066e-06	1e-05	True
+phosphorylation_st split 0	W_R_lo	0.3953042578092986	0.393123	interval width	0.03048280125352685	0.15	True
+phosphorylation_st split 0	W_R_hi	0.4661350518669093	0.46468	interval width	0.020334165307507406	0.15	True
+phosphorylation_st split 0	delta_O_lo	0.025303777013964288	0.0257355	interval width	0.03605142177464376	0.15	True
+phosphorylation_st split 0	delta_O_hi	0.038118641979380107	0.0377107	interval width	0.03406556712039104	0.15	True
+phosphorylation_st split 0	delta_U_lo	-0.11570436601240809	-0.116848	interval width	0.03299169426735582	0.15	True
+phosphorylation_st split 0	delta_U_hi	-0.08214853328899543	-0.0821837	interval width	0.0010144936145995715	0.15	True
+phosphorylation_st split 0	c_lo	0.11342476775572716	0.112806	interval width	0.017772000911254665	0.15	True
+phosphorylation_st split 0	c_hi	0.1466808644497012	0.147623	interval width	0.027059641850211594	0.15	True
+phosphorylation_st split 0	c_star_lo	0.058331139170531836	0.0587479	interval width	0.013754982176520039	0.15	True
+phosphorylation_st split 0	c_star_hi	0.0889146663020351	0.0890468	interval width	0.004361006438019226	0.15	True
+phosphorylation_st split 0	delta_R_lo	-0.03290971883370098	-0.0327007	interval width	0.012513100676543437	0.15	True
+phosphorylation_st split 0	delta_R_hi	-0.016657199368387884	-0.0159967	interval width	0.03954138939103715	0.15	True
+phosphorylation_st split 0	AP share	0.17315961748283165	0.1731596174828316	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 0	AP_base_O	0.6256495812767565	0.6256495812767565	absolute	0.0	1e-12	True
+phosphorylation_st split 0	AP_aug_O	0.6939399198533686	0.6939399198533686	absolute	0.0	1e-12	True
+phosphorylation_st split 0	AP_base_U	0.6196943819894569	0.6196943819894569	absolute	0.0	1e-12	True
+phosphorylation_st split 0	AP_aug_U	0.3593756583140683	0.3593756583140683	absolute	0.0	1e-12	True
+phosphorylation_st split 0	AP_base_target	0.6227968940022854	0.6227968940022853	absolute	1.1102230246251565e-16	1e-12	True
+phosphorylation_st split 0	AP_aug_target	0.49142452127188047	0.4914245212718804	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 0	dAP_O	0.06829033857661204	0.068290338576612	absolute	4.163336342344337e-17	1e-12	True
+phosphorylation_st split 0	dAP_O_lo	0.0530132249330231	0.0534661359548538	interval width	0.015512850644098911	0.15	True
+phosphorylation_st split 0	dAP_O_hi	0.08310633438742308	0.0826619963561131	interval width	0.015219213450233488	0.15	True
+phosphorylation_st split 0	dAP_U	-0.2603187236753886	-0.2603187236753886	absolute	0.0	1e-12	True
+phosphorylation_st split 0	dAP_U_lo	-0.2878266926059693	-0.2879514548495895	interval width	0.002188697808655964	0.15	True
+phosphorylation_st split 0	dAP_U_hi	-0.23208109590007314	-0.2309484994270709	interval width	0.019869083359050018	0.15	True
+phosphorylation_st split 0	dAP_target	-0.13137237273040497	-0.1313723727304048	absolute	1.6653345369377348e-16	1e-12	True
+phosphorylation_st split 0	dAP_target_lo	-0.15222970154182658	-0.1518547072764152	interval width	0.008878275610509582	0.15	True
+phosphorylation_st split 0	dAP_target_hi	-0.11023433616329763	-0.1096174213593751	interval width	0.01460592911046009	0.15	True
+phosphorylation_st split 0	G_AP	-0.19966271130701702	-0.1996627113070169	absolute	1.1102230246251565e-16	1e-12	True
+phosphorylation_st split 0	G_AP_lo	-0.22062387735829003	-0.2204740645276366	interval width	0.0035129420362108596	0.15	True
+phosphorylation_st split 0	G_AP_hi	-0.17831596449111686	-0.1778280916908557	interval width	0.011440067321911045	0.15	True
+phosphorylation_st split 1	n_pos	17279	17279	equal			True
+phosphorylation_st split 1	n_O	46490	46490	equal			True
+phosphorylation_st split 1	n_U	40764	40764	equal			True
+phosphorylation_st split 1	proteins	1250	1250	equal			True
+phosphorylation_st split 1	W_R	0.46718775070483876	0.467187750705	relative	3.4517149493636783e-13	1e-11	True
+phosphorylation_st split 1	delta_O	0.031498020212131994	0.0314980202121	relative	1.0157857406741146e-12	1e-11	True
+phosphorylation_st split 1	delta_U	-0.12026692809278094	-0.120266928093	relative	1.821455690436824e-12	1e-11	True
+phosphorylation_st split 1	c	0.15176494830491294	0.151764948305	relative	5.737111347426943e-13	1e-11	True
+phosphorylation_st split 1	delta_R	-0.03940470462227641	-0.0394047046223	relative	5.987163081012718e-13	1e-11	True
+phosphorylation_st split 1	c_star	0.06742047531128852	0.0674205	relative	3.6618997898239516e-07	1e-05	True
+phosphorylation_st split 1	h (3 tiers)	0.0248040263251168	0.024804	relative	1.0613254637045906e-06	1e-05	True
+phosphorylation_st split 1	W_R_lo	0.4222494175430677	0.4201	interval width	0.022559668577597367	0.15	True
+phosphorylation_st split 1	W_R_hi	0.5121757257488891	0.515377	interval width	0.03359965417793204	0.15	True
+phosphorylation_st split 1	delta_O_lo	0.025771560894399644	0.025829	interval width	0.004913608924049833	0.15	True
+phosphorylation_st split 1	delta_O_hi	0.03737066250229474	0.0375188	interval width	0.012672372299377113	0.15	True
+phosphorylation_st split 1	delta_U_lo	-0.14260169363547057	-0.142025	interval width	0.013275605614870917	0.15	True
+phosphorylation_st split 1	delta_U_hi	-0.09856377661028479	-0.0985849	interval width	0.0004862647580280966	0.15	True
+phosphorylation_st split 1	c_lo	0.1306434635233254	0.129974	interval width	0.015228231730253219	0.15	True
+phosphorylation_st split 1	c_hi	0.17427700437422894	0.173936	interval width	0.0077567984675158425	0.15	True
+phosphorylation_st split 1	c_star_lo	0.05390148417358919	0.054138	interval width	0.008330221939272957	0.15	True
+phosphorylation_st split 1	c_star_hi	0.08208367330496849	0.0825305	interval width	0.01573749035947929	0.15	True
+phosphorylation_st split 1	delta_R_lo	-0.0490743308890823	-0.0491198	interval width	0.0023308527959860575	0.15	True
+phosphorylation_st split 1	delta_R_hi	-0.029730777866936717	-0.0296123	interval width	0.006073452104919424	0.15	True
+phosphorylation_st split 1	AP share	0.16529708321773987	0.1652970832177398	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 1	AP_base_O	0.6135621179060915	0.6135621179060915	absolute	0.0	1e-12	True
+phosphorylation_st split 1	AP_aug_O	0.6873584534107009	0.6873584534107009	absolute	0.0	1e-12	True
+phosphorylation_st split 1	AP_base_U	0.6126200547159697	0.6126200547159697	absolute	0.0	1e-12	True
+phosphorylation_st split 1	AP_aug_U	0.30894828701140536	0.3089482870114053	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 1	AP_base_target	0.6127839518700566	0.6127839518700566	absolute	0.0	1e-12	True
+phosphorylation_st split 1	AP_aug_target	0.43077917623787204	0.430779176237872	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 1	dAP_O	0.0737963355046094	0.0737963355046094	absolute	0.0	1e-12	True
+phosphorylation_st split 1	dAP_O_lo	0.05802683836391029	0.0582508014497456	interval width	0.00704760861763002	0.15	True
+phosphorylation_st split 1	dAP_O_hi	0.09057227193751091	0.0900293944429851	interval width	0.017083119275963433	0.15	True
+phosphorylation_st split 1	dAP_U	-0.30367176770456433	-0.3036717677045643	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 1	dAP_U_lo	-0.33152511148185354	-0.3300956314827881	interval width	0.025218407440806938	0.15	True
+phosphorylation_st split 1	dAP_U_hi	-0.2749188585700143	-0.2734116397429944	interval width	0.026589849810485743	0.15	True
+phosphorylation_st split 1	dAP_target	-0.1820047756321846	-0.1820047756321846	absolute	0.0	1e-12	True
+phosphorylation_st split 1	dAP_target_lo	-0.2050027703115752	-0.2036246458462167	interval width	0.02990965784542021	0.15	True
+phosphorylation_st split 1	dAP_target_hi	-0.15789347449976743	-0.1575484094519067	interval width	0.007489002463389857	0.15	True
+phosphorylation_st split 1	G_AP	-0.255801111136794	-0.255801111136794	absolute	0.0	1e-12	True
+phosphorylation_st split 1	G_AP_lo	-0.2802441516952788	-0.2790127462151106	interval width	0.025112506199692856	0.15	True
+phosphorylation_st split 1	G_AP_hi	-0.23082562203035942	-0.2299771991304766	interval width	0.01730220116476866	0.15	True
+phosphorylation_st split 2	n_pos	18590	18590	equal			True
+phosphorylation_st split 2	n_O	50233	50233	equal			True
+phosphorylation_st split 2	n_U	39813	39813	equal			True
+phosphorylation_st split 2	proteins	1328	1328	equal			True
+phosphorylation_st split 2	W_R	0.44214068365057857	0.442140683651	relative	9.531822691991178e-13	1e-11	True
+phosphorylation_st split 2	delta_O	0.03074332352496112	0.030743323525	relative	1.264732876356905e-12	1e-11	True
+phosphorylation_st split 2	delta_U	-0.0746006373502418	-0.0746006373502	relative	5.60315546379512e-13	1e-11	True
+phosphorylation_st split 2	c	0.10534396087520292	0.105343960875	relative	1.9262709664642936e-12	1e-11	True
+phosphorylation_st split 2	delta_R	-0.015833527354860905	-0.0158335273549	relative	2.4690473182853343e-12	1e-11	True
+phosphorylation_st split 2	c_star	0.06953289905630446	0.0695329	relative	1.357192837318939e-08	1e-05	True
+phosphorylation_st split 2	h (3 tiers)	0.01585800813142857	0.015858	relative	5.127650755880377e-07	1e-05	True
+phosphorylation_st split 2	W_R_lo	0.4025417946493528	0.403069	interval width	0.006572977142519556	0.15	True
+phosphorylation_st split 2	W_R_hi	0.4808337248084707	0.483277	interval width	0.030461739371749886	0.15	True
+phosphorylation_st split 2	delta_O_lo	0.024875600636883582	0.0248368	interval width	0.0033961467394535284	0.15	True
+phosphorylation_st split 2	delta_O_hi	0.03646608774126708	0.0362617	interval width	0.017889674418776164	0.15	True
+phosphorylation_st split 2	delta_U_lo	-0.09020814934341773	-0.0893549	interval width	0.029902271046999964	0.15	True
+phosphorylation_st split 2	delta_U_hi	-0.06031514884636781	-0.0608203	interval width	0.017703109685511365	0.15	True
+phosphorylation_st split 2	c_lo	0.09015203295996663	0.0907118	interval width	0.018741865324950716	0.15	True
+phosphorylation_st split 2	c_hi	0.121634364427469	0.120579	interval width	0.03533523154058611	0.15	True
+phosphorylation_st split 2	c_star_lo	0.05539512809371764	0.0561296	interval width	0.026946768695879208	0.15	True
+phosphorylation_st split 2	c_star_hi	0.08357444152534088	0.083386	interval width	0.00691366157456155	0.15	True
+phosphorylation_st split 2	delta_R_lo	-0.023503271781377913	-0.0232026	interval width	0.0210794491050673	0.15	True
+phosphorylation_st split 2	delta_R_hi	-0.008534603672053389	-0.00893886	interval width	0.028341537909875758	0.15	True
+phosphorylation_st split 2	AP share	0.1711219117051438	0.1711219117051438	absolute	0.0	1e-12	True
+phosphorylation_st split 2	AP_base_O	0.6305548078125167	0.6305548078125167	absolute	0.0	1e-12	True
+phosphorylation_st split 2	AP_aug_O	0.6997487101955306	0.6997487101955306	absolute	0.0	1e-12	True
+phosphorylation_st split 2	AP_base_U	0.589313409116579	0.589313409116579	absolute	0.0	1e-12	True
+phosphorylation_st split 2	AP_aug_U	0.37994600962178954	0.3799460096217895	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st split 2	AP_base_target	0.6111427317982896	0.6111427317982896	absolute	0.0	1e-12	True
+phosphorylation_st split 2	AP_aug_target	0.5059297110699874	0.5059297110699874	absolute	0.0	1e-12	True
+phosphorylation_st split 2	dAP_O	0.06919390238301393	0.0691939023830139	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_st split 2	dAP_O_lo	0.05357587300862212	0.0536773661839742	interval width	0.0032935975332047305	0.15	True
+phosphorylation_st split 2	dAP_O_hi	0.08501873597668586	0.0844926598951419	interval width	0.017071915214402076	0.15	True
+phosphorylation_st split 2	dAP_U	-0.2093673994947895	-0.2093673994947895	absolute	0.0	1e-12	True
+phosphorylation_st split 2	dAP_U_lo	-0.23715696528083463	-0.2358730937040615	interval width	0.02394075969972564	0.15	True
+phosphorylation_st split 2	dAP_U_hi	-0.18105363871126964	-0.1822460746421796	interval width	0.022235730267497478	0.15	True
+phosphorylation_st split 2	dAP_target	-0.10521302072830219	-0.1052130207283021	absolute	8.326672684688674e-17	1e-12	True
+phosphorylation_st split 2	dAP_target_lo	-0.12668872492131103	-0.1252419367237283	interval width	0.035640014050298215	0.15	True
+phosphorylation_st split 2	dAP_target_hi	-0.08390451424934692	-0.084647446622212	interval width	0.018301310621397303	0.15	True
+phosphorylation_st split 2	G_AP	-0.17440692311131611	-0.1744069231113161	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_st split 2	G_AP_lo	-0.19746544231206933	-0.1957374178404731	interval width	0.039153874620271124	0.15	True
+phosphorylation_st split 2	G_AP_hi	-0.1521850481388854	-0.1516032296316367	interval width	0.013182943447279933	0.15	True
+phosphorylation_st mean	W_R	0.4463584256055632	0.4463584256056667	relative	2.3181546479079383e-13	1e-10	True
+phosphorylation_st mean	W_R_lo	0.4233922367278781	0.422243	interval width	0.02447840694962926	0.15	True
+phosphorylation_st mean	W_R_hi	0.46900409701438855	0.469192	interval width	0.004002278762304698	0.15	True
+phosphorylation_st mean	delta_O	0.0312351506492858	0.031235150649300002	relative	4.547413899416046e-13	1e-10	True
+phosphorylation_st mean	delta_O_lo	0.02769408162667178	0.0277944	interval width	0.014650792769152965	0.15	True
+phosphorylation_st mean	delta_O_hi	0.03474597999036974	0.0346417	interval width	0.015229359071421346	0.15	True
+phosphorylation_st mean	delta_U	-0.09781945898674416	-0.0978194589868	relative	5.708906869560701e-13	1e-10	True
+phosphorylation_st mean	delta_U_lo	-0.1084787232655732	-0.10821	interval width	0.013227890148275445	0.15	True
+phosphorylation_st mean	delta_U_hi	-0.08756766386918076	-0.0878951	interval width	0.016118028187155475	0.15	True
+phosphorylation_st mean	c	0.12905460963602997	0.12905460963600002	relative	2.3205886386958993e-13	1e-10	True
+phosphorylation_st mean	c_lo	0.11851759076588751	0.118528	interval width	0.0004982401930156181	0.15	True
+phosphorylation_st mean	c_hi	0.13954673671999715	0.13942	interval width	0.00606627991562136	0.15	True
+phosphorylation_st mean	c_star	0.070056274598297	0.0700562745983168	relative	2.826813631655349e-13	1e-10	True
+phosphorylation_st mean	c_star_lo	0.06175958246048945	0.0620129	interval width	0.015201575832221162	0.15	True
+phosphorylation_st mean	c_star_hi	0.07852558005025427	0.0786768	interval width	0.009074703385506063	0.15	True
+phosphorylation_st mean	delta_R	-0.026554938288674695	-0.026554938288699998	relative	9.528426067314505e-13	1e-10	True
+phosphorylation_st mean	delta_R_lo	-0.03173723820882873	-0.0313631	interval width	0.0388146412869184	0.15	True
+phosphorylation_st mean	delta_R_hi	-0.021584167530169878	-0.021724	interval width	0.01450679729747821	0.15	True
+phosphorylation_st mean	c_star (calibration summary)	0.070056274598297	0.0700563	relative	3.6258984566573617e-07	1e-05	True
+phosphorylation_st mean	Table 1(C) W_R as displayed	0.446	0.446	equal			True
+phosphorylation_st mean	Table 1(C) Delta_O,R as displayed	+0.0312	+0.0312	equal			True
+phosphorylation_st mean	Table 1(C) Delta_U,R as displayed	−0.0978	−0.0978	equal			True
+phosphorylation_st mean	Table 1(C) c_R as displayed	0.1291	0.1291	equal			True
+phosphorylation_st mean	Table 1(C) c_R* as displayed	0.0701	0.0701	equal			True
+phosphorylation_st mean	Table 1(C) Delta_R as displayed	−0.0266	−0.0266	equal			True
+phosphorylation_st mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+phosphorylation_st mean	h (3 tiers)	0.021299363473208932	0.0212994	relative	1.7149211277077398e-06	1e-05	True
+phosphorylation_st mean	Extended Data Table 3 h as displayed	0.021	0.021	equal			True
+phosphorylation_st mean	h_lo	0.015933458161204037	0.0163089	interval width	0.03203182680476448	0.15	True
+phosphorylation_st mean	h_hi	0.027549306609804147	0.0280298	interval width	0.04099458149082863	0.15	True
+phosphorylation_st mean	dAP_O	0.0704268588214118	0.0704268588214118	absolute	0.0	1e-12	True
+phosphorylation_st mean	dAP_O_lo	0.06116391803422787	0.0618141860807661	interval width	0.0375437171384368	0.15	True
+phosphorylation_st mean	dAP_O_hi	0.07952519749828453	0.0791344754953829	interval width	0.02255863014459207	0.15	True
+phosphorylation_st mean	dAP_U	-0.2577859636249142	-0.2577859636249142	absolute	0.0	1e-12	True
+phosphorylation_st mean	dAP_U_lo	-0.2745655534788753	-0.2732010489245711	interval width	0.04254759089704635	0.15	True
+phosphorylation_st mean	dAP_U_hi	-0.24087973000090387	-0.2411309710297748	interval width	0.007834125931814007	0.15	True
+phosphorylation_st mean	dAP_target	-0.13953005636363058	-0.1395300563636305	absolute	8.326672684688674e-17	1e-12	True
+phosphorylation_st mean	dAP_target_lo	-0.15245241943637486	-0.1512674339643653	interval width	0.04833046561296883	0.15	True
+phosphorylation_st mean	dAP_target_hi	-0.12606325704605695	-0.126749038435157	interval width	0.027970076112162238	0.15	True
+phosphorylation_st mean	G_AP	-0.20995691518504236	-0.2099569151850423	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_st mean	G_AP_lo	-0.22328004422554398	-0.2218148160686768	interval width	0.056847380856650045	0.15	True
+phosphorylation_st mean	G_AP_hi	-0.19580394952652194	-0.1960400462413389	interval width	0.009159993140521924	0.15	True
+phosphorylation_y	input rows	20964	20964	equal			True
+phosphorylation_y	base read back exactly	True	True	equal			True
+phosphorylation_y	aug read back exactly	True	True	equal			True
+phosphorylation_y	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+phosphorylation_y split 0	n_pos	1150	1150	equal			True
+phosphorylation_y split 0	n_O	4387	4387	equal			True
+phosphorylation_y split 0	n_U	1473	1473	equal			True
+phosphorylation_y split 0	proteins	500	500	equal			True
+phosphorylation_y split 0	W_R	0.25136518771331057	0.251365187713	relative	1.2355923028351186e-12	1e-11	True
+phosphorylation_y split 0	delta_O	0.05409936472383814	0.0540993647238	relative	7.049280724565853e-13	1e-11	True
+phosphorylation_y split 0	delta_U	-0.07441069689187985	-0.0744106968919	relative	2.708017629000339e-13	1e-11	True
+phosphorylation_y split 0	c	0.12851006161571799	0.128510061616	relative	2.194570606254322e-12	1e-11	True
+phosphorylation_y split 0	delta_R	0.02179640896275408	0.0217964089628	relative	2.106683283814077e-12	1e-11	True
+phosphorylation_y split 0	c_star	0.21522218416951222	0.215222	relative	8.557188030219831e-07	1e-05	True
+phosphorylation_y split 0	h (3 tiers)	0.05207028008695003	0.0520703	relative	3.824262578253191e-07	1e-05	True
+phosphorylation_y split 0	W_R_lo	0.20368080652908666	0.20503	interval width	0.013789089589793392	0.15	True
+phosphorylation_y split 0	W_R_hi	0.299008213334252	0.302875	interval width	0.03951951214418747	0.15	True
+phosphorylation_y split 0	delta_O_lo	0.03638705739620397	0.0363941	interval width	0.00020032209771267355	0.15	True
+phosphorylation_y split 0	delta_O_hi	0.07144116282199711	0.0715505	interval width	0.003110022015988304	0.15	True
+phosphorylation_y split 0	delta_U_lo	-0.10946042954262936	-0.110112	interval width	0.009636021919699806	0.15	True
+phosphorylation_y split 0	delta_U_hi	-0.042311166609494404	-0.0424938	interval width	0.0027009501954443423	0.15	True
+phosphorylation_y split 0	c_lo	0.0968627797067491	0.0961012	interval width	0.011166399425670236	0.15	True
+phosphorylation_y split 0	c_hi	0.16219849613404982	0.164304	interval width	0.030871223262830573	0.15	True
+phosphorylation_y split 0	c_star_lo	0.1426906315478437	0.141479	interval width	0.007509942219352695	0.15	True
+phosphorylation_y split 0	c_star_hi	0.30414295437645217	0.302816	interval width	0.008224736895146148	0.15	True
+phosphorylation_y split 0	delta_R_lo	0.004986884891234838	0.00444337	interval width	0.016053188537682842	0.15	True
+phosphorylation_y split 0	delta_R_hi	0.038891437075353155	0.0383005	interval width	0.017453844296700695	0.15	True
+phosphorylation_y split 0	AP share	0.16405135520684735	0.1640513552068473	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_y split 0	AP_base_O	0.4255756585390282	0.4255756585390282	absolute	0.0	1e-12	True
+phosphorylation_y split 0	AP_aug_O	0.5456206105361772	0.5456206105361772	absolute	0.0	1e-12	True
+phosphorylation_y split 0	AP_base_U	0.5024013015564608	0.5024013015564608	absolute	0.0	1e-12	True
+phosphorylation_y split 0	AP_aug_U	0.3371090546535442	0.3371090546535442	absolute	0.0	1e-12	True
+phosphorylation_y split 0	AP_base_target	0.4420922354021965	0.4420922354021965	absolute	0.0	1e-12	True
+phosphorylation_y split 0	AP_aug_target	0.4692170404831245	0.4692170404831245	absolute	0.0	1e-12	True
+phosphorylation_y split 0	dAP_O	0.12004495199714899	0.1200449519971489	absolute	8.326672684688674e-17	1e-12	True
+phosphorylation_y split 0	dAP_O_lo	0.08490780353345344	0.0837027477566858	interval width	0.017287272094690602	0.15	True
+phosphorylation_y split 0	dAP_O_hi	0.15585095461802137	0.1534104361743245	interval width	0.03501074987704391	0.15	True
+phosphorylation_y split 0	dAP_U	-0.1652922469029166	-0.1652922469029166	absolute	0.0	1e-12	True
+phosphorylation_y split 0	dAP_U_lo	-0.22039620924667577	-0.2196848744936206	interval width	0.006247887317716169	0.15	True
+phosphorylation_y split 0	dAP_U_hi	-0.10833519962066554	-0.1058328286927689	interval width	0.021979147676219613	0.15	True
+phosphorylation_y split 0	dAP_target	0.027124805080928016	0.027124805080928	absolute	1.734723475976807e-17	1e-12	True
+phosphorylation_y split 0	dAP_target_lo	-0.006487616181991927	-0.0063917092382673	interval width	0.0014812547930046361	0.15	True
+phosphorylation_y split 0	dAP_target_hi	0.06038991041394161	0.0583553850344779	interval width	0.031422651507623314	0.15	True
+phosphorylation_y split 0	G_AP	-0.09292014691622097	-0.0929201469162209	absolute	6.938893903907228e-17	1e-12	True
+phosphorylation_y split 0	G_AP_lo	-0.12108362423003273	-0.1203124407980006	interval width	0.01414658293788091	0.15	True
+phosphorylation_y split 0	G_AP_hi	-0.06569209880451879	-0.0657986804490547	interval width	0.0019551328665215833	0.15	True
+phosphorylation_y split 1	n_pos	1178	1178	equal			True
+phosphorylation_y split 1	n_O	4387	4387	equal			True
+phosphorylation_y split 1	n_U	1294	1294	equal			True
+phosphorylation_y split 1	proteins	469	469	equal			True
+phosphorylation_y split 1	W_R	0.22777679985917973	0.227776799859	relative	7.890063967113732e-13	1e-11	True
+phosphorylation_y split 1	delta_O	0.04354498144889418	0.0435449814489	relative	1.335353213618408e-13	1e-11	True
+phosphorylation_y split 1	delta_U	-0.08664943070144826	-0.0866494307014	relative	5.570370815465592e-13	1e-11	True
+phosphorylation_y split 1	c	0.13019441215034244	0.13019441215	relative	2.6302840981461395e-12	1e-11	True
+phosphorylation_y split 1	delta_R	0.013889714889742073	0.0138897148897	relative	3.029021747168074e-12	1e-11	True
+phosphorylation_y split 1	c_star	0.19117391005499834	0.191174	relative	4.7048762733908867e-07	1e-05	True
+phosphorylation_y split 1	h (3 tiers)	0.05484648633675149	0.0548465	relative	2.4911796580937373e-07	1e-05	True
+phosphorylation_y split 1	W_R_lo	0.1773174203439231	0.177626	interval width	0.0029203582650538804	0.15	True
+phosphorylation_y split 1	W_R_hi	0.28088982752836217	0.283291	interval width	0.022724388128877553	0.15	True
+phosphorylation_y split 1	delta_O_lo	0.029212004990544736	0.0282177	interval width	0.03129156081083658	0.15	True
+phosphorylation_y split 1	delta_O_hi	0.05948794714337071	0.0599932	interval width	0.01590070515426328	0.15	True
+phosphorylation_y split 1	delta_U_lo	-0.12323882582762224	-0.121841	interval width	0.02107775051603556	0.15	True
+phosphorylation_y split 1	delta_U_hi	-0.056145994764174874	-0.0555234	interval width	0.009388077436078406	0.15	True
+phosphorylation_y split 1	c_lo	0.09715874628408423	0.0967743	interval width	0.00538570667800796	0.15	True
+phosphorylation_y split 1	c_hi	0.1688549331245545	0.168157	interval width	0.009777342753279008	0.15	True
+phosphorylation_y split 1	c_star_lo	0.11909717423577086	0.118344	interval width	0.004491146413106918	0.15	True
+phosphorylation_y split 1	c_star_hi	0.29104790788884344	0.286046	interval width	0.029826167182522657	0.15	True
+phosphorylation_y split 1	delta_R_lo	0.00030686145974466136	-0.000679641	interval width	0.03326200232656965	0.15	True
+phosphorylation_y split 1	delta_R_hi	0.029033242542817417	0.0289789	interval width	0.0018322729637111406	0.15	True
+phosphorylation_y split 1	AP share	0.17174515235457063	0.1717451523545706	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_y split 1	AP_base_O	0.4466373965646368	0.4466373965646368	absolute	0.0	1e-12	True
+phosphorylation_y split 1	AP_aug_O	0.5593865646731129	0.5593865646731129	absolute	0.0	1e-12	True
+phosphorylation_y split 1	AP_base_U	0.5324403817074103	0.5324403817074103	absolute	0.0	1e-12	True
+phosphorylation_y split 1	AP_aug_U	0.3355037007087964	0.3355037007087964	absolute	0.0	1e-12	True
+phosphorylation_y split 1	AP_base_target	0.4632019242994721	0.4632019242994721	absolute	0.0	1e-12	True
+phosphorylation_y split 1	AP_aug_target	0.47837175279901634	0.4783717527990163	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_y split 1	dAP_O	0.11274916810847607	0.112749168108476	absolute	6.938893903907228e-17	1e-12	True
+phosphorylation_y split 1	dAP_O_lo	0.07628522886201923	0.0767285934910849	interval width	0.006108074852281158	0.15	True
+phosphorylation_y split 1	dAP_O_hi	0.15039000498326538	0.1493152332733552	interval width	0.014806742854250538	0.15	True
+phosphorylation_y split 1	dAP_U	-0.19693668099861383	-0.1969366809986138	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_y split 1	dAP_U_lo	-0.2549687401947491	-0.253001331021345	interval width	0.017021478273371193	0.15	True
+phosphorylation_y split 1	dAP_U_hi	-0.13832661987367378	-0.137417411586923	interval width	0.007866217819915991	0.15	True
+phosphorylation_y split 1	dAP_target	0.015169828499544236	0.0151698284995442	absolute	3.642919299551295e-17	1e-12	True
+phosphorylation_y split 1	dAP_target_lo	-0.019399856241754988	-0.0192075871955085	interval width	0.0026591629460817933	0.15	True
+phosphorylation_y split 1	dAP_target_hi	0.053819316889136805	0.0530967620094889	interval width	0.009993242282000419	0.15	True
+phosphorylation_y split 1	G_AP	-0.09757933960893184	-0.0975793396089318	absolute	4.163336342344337e-17	1e-12	True
+phosphorylation_y split 1	G_AP_lo	-0.12406264206031345	-0.1249404107623345	interval width	0.015371767633481437	0.15	True
+phosphorylation_y split 1	G_AP_hi	-0.06934809988853566	-0.0678377584877077	interval width	0.02644958405021518	0.15	True
+phosphorylation_y split 2	n_pos	1145	1145	equal			True
+phosphorylation_y split 2	n_O	4604	4604	equal			True
+phosphorylation_y split 2	n_U	1346	1346	equal			True
+phosphorylation_y split 2	proteins	493	493	equal			True
+phosphorylation_y split 2	W_R	0.22621848739495798	0.226218487395	relative	1.8575821086049295e-13	1e-11	True
+phosphorylation_y split 2	delta_O	0.04642393741534789	0.0464239374153	relative	1.0316282588513006e-12	1e-11	True
+phosphorylation_y split 2	delta_U	-0.11880616674344813	-0.118806166743	relative	3.771922437927996e-12	1e-11	True
+phosphorylation_y split 2	c	0.16523010415879602	0.165230104159	relative	1.2344949259547291e-12	1e-11	True
+phosphorylation_y split 2	delta_R	0.009045833180433706	0.00904583318043	relative	4.096216756133372e-13	1e-11	True
+phosphorylation_y split 2	c_star	0.20521725677661215	0.205217	relative	1.2512443517824639e-06	1e-05	True
+phosphorylation_y split 2	h (3 tiers)	0.03962215134714242	0.0396222	relative	1.227919135812423e-06	1e-05	True
+phosphorylation_y split 2	W_R_lo	0.18719253173141925	0.18387	interval width	0.03814004329291788	0.15	True
+phosphorylation_y split 2	W_R_hi	0.27241393993292357	0.270984	interval width	0.01641458241985861	0.15	True
+phosphorylation_y split 2	delta_O_lo	0.03122592351684789	0.0312068	interval width	0.0006233930483559153	0.15	True
+phosphorylation_y split 2	delta_O_hi	0.06238542646225205	0.0618833	interval width	0.016368440410478628	0.15	True
+phosphorylation_y split 2	delta_U_lo	-0.15373064561086525	-0.153255	interval width	0.007141322021797921	0.15	True
+phosphorylation_y split 2	delta_U_hi	-0.08851106901156604	-0.0866503	interval width	0.02793750308260585	0.15	True
+phosphorylation_y split 2	c_lo	0.13138146464416878	0.131607	interval width	0.0032106048063436803	0.15	True
+phosphorylation_y split 2	c_hi	0.20211506824628028	0.201854	interval width	0.0037164326772713015	0.15	True
+phosphorylation_y split 2	c_star_lo	0.13437671337180912	0.13273	interval width	0.010757840295086155	0.15	True
+phosphorylation_y split 2	c_star_hi	0.28460437657712845	0.285801	interval width	0.00781744042223268	0.15	True
+phosphorylation_y split 2	delta_R_lo	-0.005655552104136029	-0.00524369	interval width	0.014631245686370498	0.15	True
+phosphorylation_y split 2	delta_R_hi	0.023891245404476767	0.0229058	interval width	0.035007575784739474	0.15	True
+phosphorylation_y split 2	AP share	0.1613812544045102	0.1613812544045102	absolute	0.0	1e-12	True
+phosphorylation_y split 2	AP_base_O	0.44653692952868923	0.4465369295286892	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_y split 2	AP_aug_O	0.550327497943573	0.550327497943573	absolute	0.0	1e-12	True
+phosphorylation_y split 2	AP_base_U	0.5154868598269776	0.5154868598269776	absolute	0.0	1e-12	True
+phosphorylation_y split 2	AP_aug_U	0.2938096439053994	0.2938096439053994	absolute	0.0	1e-12	True
+phosphorylation_y split 2	AP_base_target	0.46020581307196196	0.4602058130719619	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_y split 2	AP_aug_target	0.4556160105516302	0.4556160105516302	absolute	0.0	1e-12	True
+phosphorylation_y split 2	dAP_O	0.10379056841488382	0.1037905684148838	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_y split 2	dAP_O_lo	0.06308119148069428	0.0639149208982395	interval width	0.010551135328835917	0.15	True
+phosphorylation_y split 2	dAP_O_hi	0.14407182654531328	0.1429329025240325	interval width	0.014413479031575279	0.15	True
+phosphorylation_y split 2	dAP_U	-0.22167721592157824	-0.2216772159215782	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_y split 2	dAP_U_lo	-0.2672239906956918	-0.2710051466631549	interval width	0.037775295035611535	0.15	True
+phosphorylation_y split 2	dAP_U_hi	-0.1731717355614145	-0.1709091457213087	interval width	0.022604198157929602	0.15	True
+phosphorylation_y split 2	dAP_target	-0.004589802520331754	-0.0045898025203317	absolute	5.377642775528102e-17	1e-12	True
+phosphorylation_y split 2	dAP_target_lo	-0.03840943794680493	-0.0378909413234378	interval width	0.007615812100053008	0.15	True
+phosphorylation_y split 2	dAP_target_hi	0.03119173054123174	0.0301906521501617	interval width	0.014704097539347922	0.15	True
+phosphorylation_y split 2	G_AP	-0.10838037093521558	-0.1083803709352155	absolute	6.938893903907228e-17	1e-12	True
+phosphorylation_y split 2	G_AP_lo	-0.13518365673950086	-0.1362319347767276	interval width	0.018898351158518508	0.15	True
+phosphorylation_y split 2	G_AP_hi	-0.08155033472067258	-0.0807626492060539	interval width	0.01420039047762898	0.15	True
+phosphorylation_y mean	W_R	0.23512015832248276	0.23512015832233332	relative	6.355729775822953e-13	1e-10	True
+phosphorylation_y mean	W_R_lo	0.20795075049724793	0.207922	interval width	0.0005167421051786785	0.15	True
+phosphorylation_y mean	W_R_hi	0.2631648682733817	0.26356	interval width	0.007101831960500268	0.15	True
+phosphorylation_y mean	delta_O	0.04802276119602674	0.048022761196	relative	5.56871292687892e-13	1e-10	True
+phosphorylation_y mean	delta_O_lo	0.03917361060835691	0.0390385	interval width	0.007439519875168723	0.15	True
+phosphorylation_y mean	delta_O_hi	0.0570381482374472	0.0571997	interval width	0.008895434362971692	0.15	True
+phosphorylation_y mean	delta_U	-0.0932887647789254	-0.09328876477876667	relative	1.7015354134253799e-12	1e-10	True
+phosphorylation_y mean	delta_U_lo	-0.11262686359992764	-0.11231	interval width	0.008707747183264305	0.15	True
+phosphorylation_y mean	delta_U_hi	-0.0752760768629153	-0.0759213	interval width	0.01773141489211462	0.15	True
+phosphorylation_y mean	c	0.14131152597495214	0.141311525975	relative	3.3861790134379906e-13	1e-10	True
+phosphorylation_y mean	c_lo	0.12284695736523146	0.123931	interval width	0.028563517990317682	0.15	True
+phosphorylation_y mean	c_hi	0.1621090236437911	0.161883	interval width	0.0059555133798244	0.15	True
+phosphorylation_y mean	c_star	0.20387111700037422	0.20387111700038782	relative	6.67099501477313e-14	1e-10	True
+phosphorylation_y mean	c_star_lo	0.16230223264484797	0.160081	interval width	0.024043217457898683	0.15	True
+phosphorylation_y mean	c_star_hi	0.2550575149141763	0.252466	interval width	0.02805125198004277	0.15	True
+phosphorylation_y mean	delta_R	0.014910652344309954	0.01491065234431	relative	3.141212924144616e-15	1e-10	True
+phosphorylation_y mean	delta_R_lo	0.0066984709833784965	0.00585587	interval width	0.04737617932186225	0.15	True
+phosphorylation_y mean	delta_R_hi	0.023862023791005185	0.0236412	interval width	0.01241606374496191	0.15	True
+phosphorylation_y mean	c_star (calibration summary)	0.20387111700037422	0.203871	relative	5.738941498415839e-07	1e-05	True
+phosphorylation_y mean	Table 1(C) W_R as displayed	0.235	0.235	equal			True
+phosphorylation_y mean	Table 1(C) Delta_O,R as displayed	+0.0480	+0.0480	equal			True
+phosphorylation_y mean	Table 1(C) Delta_U,R as displayed	−0.0933	−0.0933	equal			True
+phosphorylation_y mean	Table 1(C) c_R as displayed	0.1413	0.1413	equal			True
+phosphorylation_y mean	Table 1(C) c_R* as displayed	0.2039	0.2039	equal			True
+phosphorylation_y mean	Table 1(C) Delta_R as displayed	+0.0149	+0.0149	equal			True
+phosphorylation_y mean	Table 1(C) sign persists as displayed	3/3	3/3	equal			True
+phosphorylation_y mean	h (3 tiers)	0.04884630592361464	0.0488463	relative	1.212704880506491e-07	1e-05	True
+phosphorylation_y mean	Extended Data Table 3 h as displayed	0.049	0.049	equal			True
+phosphorylation_y mean	h_lo	0.04097387217525198	0.0415059	interval width	0.02576331073905926	0.15	True
+phosphorylation_y mean	h_hi	0.06210491983648716	0.0621565	interval width	0.002497756167513031	0.15	True
+phosphorylation_y mean	dAP_O	0.11219489617350296	0.1121948961735029	absolute	6.938893903907228e-17	1e-12	True
+phosphorylation_y mean	dAP_O_lo	0.0903308888830613	0.0903002914714	interval width	0.0007311506597042713	0.15	True
+phosphorylation_y mean	dAP_O_hi	0.13311760993546567	0.1321485907995921	interval width	0.02315552009113008	0.15	True
+phosphorylation_y mean	dAP_U	-0.19463538127436955	-0.1946353812743695	absolute	5.551115123125783e-17	1e-12	True
+phosphorylation_y mean	dAP_U_lo	-0.22384597860128702	-0.2248707215486461	interval width	0.016429693184729255	0.15	True
+phosphorylation_y mean	dAP_U_hi	-0.16178092553372805	-0.162499322652924	interval width	0.011518053657847548	0.15	True
+phosphorylation_y mean	dAP_target	0.012568277020046833	0.0125682770200468	absolute	3.2959746043559335e-17	1e-12	True
+phosphorylation_y mean	dAP_target_lo	-0.006532823686267746	-0.0062497728351558	interval width	0.007118304906138235	0.15	True
+phosphorylation_y mean	dAP_target_hi	0.03348560146826511	0.0335140269520472	interval width	0.0007148583368342331	0.15	True
+phosphorylation_y mean	G_AP	-0.09962661915345612	-0.0996266191534561	absolute	2.7755575615628914e-17	1e-12	True
+phosphorylation_y mean	G_AP_lo	-0.1152784998554299	-0.1148316528787044	interval width	0.013844183283798243	0.15	True
+phosphorylation_y mean	G_AP_hi	-0.08254051393496199	-0.0825547776333117	interval width	0.00044191695265631114	0.15	True
+ubiquitination_k	input rows	138192	138192	equal			True
+ubiquitination_k	base read back exactly	True	True	equal			True
+ubiquitination_k	aug read back exactly	True	True	equal			True
+ubiquitination_k	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+ubiquitination_k split 0	n_pos	10636	10636	equal			True
+ubiquitination_k split 0	n_O	13918	13918	equal			True
+ubiquitination_k split 0	n_U	21381	21381	equal			True
+ubiquitination_k split 0	proteins	1202	1202	equal			True
+ubiquitination_k split 0	W_R	0.6057112099492904	0.605711209949	relative	4.794930958375281e-13	1e-11	True
+ubiquitination_k split 0	delta_O	0.04645566202753881	0.0464556620275	relative	8.35553101696825e-13	1e-11	True
+ubiquitination_k split 0	delta_U	-0.05589007791605993	-0.0558900779161	relative	7.168566388707601e-13	1e-11	True
+ubiquitination_k split 0	c	0.10234573994359875	0.102345739944	relative	3.920519594727524e-12	1e-11	True
+ubiquitination_k split 0	delta_R	-0.015536299946853807	-0.0155362999469	relative	2.973180028461492e-12	1e-11	True
+ubiquitination_k split 0	c_star	0.07669605789767048	0.0766961	relative	5.489500708055077e-07	1e-05	True
+ubiquitination_k split 0	h (3 tiers)	0.03313545409798879	0.0331355	relative	1.3852819847568815e-06	1e-05	True
+ubiquitination_k split 0	W_R_lo	0.562363949299847	0.560794	interval width	0.017258258946519618	0.15	True
+ubiquitination_k split 0	W_R_hi	0.6493374051045627	0.651762	interval width	0.02665327252921058	0.15	True
+ubiquitination_k split 0	delta_O_lo	0.0338578858321234	0.0341502	interval width	0.012064938992116539	0.15	True
+ubiquitination_k split 0	delta_O_hi	0.05801828553645551	0.0583786	interval width	0.014871574827247975	0.15	True
+ubiquitination_k split 0	delta_U_lo	-0.07524166034846494	-0.0770423	interval width	0.04389887467508222	0.15	True
+ubiquitination_k split 0	delta_U_hi	-0.035123459167415653	-0.0360244	interval width	0.02196457723541051	0.15	True
+ubiquitination_k split 0	c_lo	0.07804890151504904	0.0786458	interval width	0.012470406160445723	0.15	True
+ubiquitination_k split 0	c_hi	0.1261123721717287	0.126511	interval width	0.008328134600321842	0.15	True
+ubiquitination_k split 0	c_star_lo	0.05566994841701579	0.0554544	interval width	0.005128063764409141	0.15	True
+ubiquitination_k split 0	c_star_hi	0.09818534046560147	0.0974875	interval width	0.016602165093734824	0.15	True
+ubiquitination_k split 0	delta_R_lo	-0.026992012351852262	-0.0277792	interval width	0.03264767365698413	0.15	True
+ubiquitination_k split 0	delta_R_hi	-0.0035279762333799763	-0.0036676	interval width	0.0057907300477788165	0.15	True
+ubiquitination_k split 0	AP share	0.23154457385435942	0.2315445738543594	absolute	2.7755575615628914e-17	1e-12	True
+ubiquitination_k split 0	AP_base_O	0.5726998157405663	0.5726998157405663	absolute	0.0	1e-12	True
+ubiquitination_k split 0	AP_aug_O	0.7078937846218434	0.7078937846218434	absolute	0.0	1e-12	True
+ubiquitination_k split 0	AP_base_U	0.46308258838272737	0.4630825883827273	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 0	AP_aug_U	0.3801096001496999	0.3801096001496999	absolute	0.0	1e-12	True
+ubiquitination_k split 0	AP_base_target	0.5005156719515303	0.5005156719515302	absolute	1.1102230246251565e-16	1e-12	True
+ubiquitination_k split 0	AP_aug_target	0.46216653818677095	0.4621665381867709	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 0	dAP_O	0.1351939688812771	0.1351939688812771	absolute	0.0	1e-12	True
+ubiquitination_k split 0	dAP_O_lo	0.10888349383226284	0.1091374551939262	interval width	0.004914892872997785	0.15	True
+ubiquitination_k split 0	dAP_O_hi	0.16067577300477875	0.1608092552159808	interval width	0.0025832700069491135	0.15	True
+ubiquitination_k split 0	dAP_U	-0.08297298823302746	-0.0829729882330274	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 0	dAP_U_lo	-0.10575108234299745	-0.1076416040870825	interval width	0.03849535856987425	0.15	True
+ubiquitination_k split 0	dAP_U_hi	-0.05702510070074322	-0.0585312226198337	interval width	0.03066809652242049	0.15	True
+ubiquitination_k split 0	dAP_target	-0.0383491337647594	-0.0383491337647592	absolute	2.0122792321330962e-16	1e-12	True
+ubiquitination_k split 0	dAP_target_lo	-0.05720931606702416	-0.05836684453234	interval width	0.028786255760419495	0.15	True
+ubiquitination_k split 0	dAP_target_hi	-0.017918993093672356	-0.0181556939419455	interval width	0.005886448032394474	0.15	True
+ubiquitination_k split 0	G_AP	-0.1735431026460365	-0.1735431026460364	absolute	1.1102230246251565e-16	1e-12	True
+ubiquitination_k split 0	G_AP_lo	-0.19912160301383772	-0.199497523088145	interval width	0.007098140281021857	0.15	True
+ubiquitination_k split 0	G_AP_hi	-0.1453910949195568	-0.1465371617224541	interval width	0.021640086535356557	0.15	True
+ubiquitination_k split 1	n_pos	10109	10109	equal			True
+ubiquitination_k split 1	n_O	13091	13091	equal			True
+ubiquitination_k split 1	n_U	23229	23229	equal			True
+ubiquitination_k split 1	proteins	1114	1114	equal			True
+ubiquitination_k split 1	W_R	0.6395649779735683	0.639564977974	relative	6.750928352025489e-13	1e-11	True
+ubiquitination_k split 1	delta_O	0.04651698895906742	0.0465169889591	relative	7.004977429084824e-13	1e-11	True
+ubiquitination_k split 1	delta_U	-0.04018741671269832	-0.0401874167127	relative	4.178453013664065e-14	1e-11	True
+ubiquitination_k split 1	c	0.08670440567176574	0.0867044056718	relative	3.9518474098298447e-13	1e-11	True
+ubiquitination_k split 1	delta_R	-0.008936112344606763	-0.00893611234461	relative	3.6223738929660856e-13	1e-11	True
+ubiquitination_k split 1	c_star	0.07273223294129444	0.0727322	relative	4.5291211378456034e-07	1e-05	True
+ubiquitination_k split 1	h (3 tiers)	0.03224283656522242	0.0322428	relative	1.134058531496927e-06	1e-05	True
+ubiquitination_k split 1	W_R_lo	0.5936180815934268	0.594464	interval width	0.009640095801404224	0.15	True
+ubiquitination_k split 1	W_R_hi	0.681174809414932	0.682214	interval width	0.011842627750062243	0.15	True
+ubiquitination_k split 1	delta_O_lo	0.03680469666044588	0.0364379	interval width	0.018528733459917922	0.15	True
+ubiquitination_k split 1	delta_O_hi	0.05681952344966929	0.056234	interval width	0.029577717311454907	0.15	True
+ubiquitination_k split 1	delta_U_lo	-0.06204055341660918	-0.0616766	interval width	0.008671958269417543	0.15	True
+ubiquitination_k split 1	delta_U_hi	-0.0196884484875154	-0.0197076	interval width	0.0004563252039504968	0.15	True
+ubiquitination_k split 1	c_lo	0.06281805996793122	0.0631579	interval width	0.006968347418114875	0.15	True
+ubiquitination_k split 1	c_hi	0.11178365200300422	0.111927	interval width	0.0029393201226961254	0.15	True
+ubiquitination_k split 1	c_star_lo	0.05617448295895271	0.0554192	interval width	0.021485407030142404	0.15	True
+ubiquitination_k split 1	c_star_hi	0.09078781027447043	0.0905725	interval width	0.006124895087244408	0.15	True
+ubiquitination_k split 1	delta_R_lo	-0.02030496166456812	-0.0208046	interval width	0.02097643503668623	0.15	True
+ubiquitination_k split 1	delta_R_hi	0.00319378280347798	0.00301443	interval width	0.0075298113935781666	0.15	True
+ubiquitination_k split 1	AP share	0.21773029787417347	0.2177302978741734	absolute	8.326672684688674e-17	1e-12	True
+ubiquitination_k split 1	AP_base_O	0.5460393765624025	0.5460393765624025	absolute	0.0	1e-12	True
+ubiquitination_k split 1	AP_aug_O	0.6906695221730513	0.6906695221730513	absolute	0.0	1e-12	True
+ubiquitination_k split 1	AP_base_U	0.4380160993936524	0.4380160993936524	absolute	0.0	1e-12	True
+ubiquitination_k split 1	AP_aug_U	0.37256019337027857	0.3725601933702785	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 1	AP_base_target	0.47146814777223517	0.4714681477722351	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 1	AP_aug_target	0.4441252104961263	0.4441252104961263	absolute	0.0	1e-12	True
+ubiquitination_k split 1	dAP_O	0.1446301456106488	0.1446301456106488	absolute	0.0	1e-12	True
+ubiquitination_k split 1	dAP_O_lo	0.1183268187205489	0.1179066437581133	interval width	0.008073094993771594	0.15	True
+ubiquitination_k split 1	dAP_O_hi	0.17176770266950347	0.1699529732958884	interval width	0.03486757644067761	0.15	True
+ubiquitination_k split 1	dAP_U	-0.06545590602337381	-0.0654559060233738	absolute	1.3877787807814457e-17	1e-12	True
+ubiquitination_k split 1	dAP_U_lo	-0.08847160054172205	-0.088208300867688	interval width	0.005765878970152344	0.15	True
+ubiquitination_k split 1	dAP_U_hi	-0.04123136086440567	-0.0425431602365619	interval width	0.028726493645397606	0.15	True
+ubiquitination_k split 1	dAP_target	-0.02734293727610887	-0.0273429372761088	absolute	6.938893903907228e-17	1e-12	True
+ubiquitination_k split 1	dAP_target_lo	-0.04562069523470364	-0.0455102851342304	interval width	0.0029497115688839593	0.15	True
+ubiquitination_k split 1	dAP_target_hi	-0.007419944193370094	-0.0080794726988934	interval width	0.017619935625566893	0.15	True
+ubiquitination_k split 1	G_AP	-0.17197308288675767	-0.1719730828867576	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 1	G_AP_lo	-0.19821748390291366	-0.1968306373043257	interval width	0.026501389137931514	0.15	True
+ubiquitination_k split 1	G_AP_hi	-0.14492883095923154	-0.1444995466067835	interval width	0.008203237248181543	0.15	True
+ubiquitination_k split 2	n_pos	10739	10739	equal			True
+ubiquitination_k split 2	n_O	14067	14067	equal			True
+ubiquitination_k split 2	n_U	21022	21022	equal			True
+ubiquitination_k split 2	proteins	1162	1162	equal			True
+ubiquitination_k split 2	W_R	0.5991051326626579	0.599105132663	relative	5.711363791335539e-13	1e-11	True
+ubiquitination_k split 2	delta_O	0.042810098556379295	0.0428100985564	relative	4.836629698943714e-13	1e-11	True
+ubiquitination_k split 2	delta_U	-0.044834182776819276	-0.0448341827768	relative	4.29945324553323e-13	1e-11	True
+ubiquitination_k split 2	c	0.08764428133319857	0.0876442813332	relative	1.6309245993707773e-14	1e-11	True
+ubiquitination_k split 2	delta_R	-0.009698040238869943	-0.00969804023887	relative	5.902829159007988e-15	1e-11	True
+ubiquitination_k split 2	c_star	0.07145673809555671	0.0714567	relative	5.33127848182109e-07	1e-05	True
+ubiquitination_k split 2	h (3 tiers)	0.029711587555489638	0.0297116	relative	4.1884349423015715e-07	1e-05	True
+ubiquitination_k split 2	W_R_lo	0.5558787391099673	0.556495	interval width	0.007074188879314899	0.15	True
+ubiquitination_k split 2	W_R_hi	0.6429629158168447	0.643609	interval width	0.007416536758216357	0.15	True
+ubiquitination_k split 2	delta_O_lo	0.0330284795840916	0.0338474	interval width	0.04446063390566257	0.15	True
+ubiquitination_k split 2	delta_O_hi	0.0514392259171171	0.0522664	interval width	0.044908740044676425	0.15	True
+ubiquitination_k split 2	delta_U_lo	-0.06590058658637649	-0.0658098	interval width	0.002200961641764436	0.15	True
+ubiquitination_k split 2	delta_U_hi	-0.024241527801562992	-0.0245612	interval width	0.007749892079658616	0.15	True
+ubiquitination_k split 2	c_lo	0.06523087609969026	0.0656146	interval width	0.008627002619408805	0.15	True
+ubiquitination_k split 2	c_hi	0.11008180926027841	0.110094	interval width	0.0002740760828964599	0.15	True
+ubiquitination_k split 2	c_star_lo	0.054710775389305376	0.0554709	interval width	0.023351087819323563	0.15	True
+ubiquitination_k split 2	c_star_hi	0.0869459596150057	0.0880229	interval width	0.03308369332127976	0.15	True
+ubiquitination_k split 2	delta_R_lo	-0.02085413961166927	-0.0214119	interval width	0.023466971124939135	0.15	True
+ubiquitination_k split 2	delta_R_hi	0.002060899625046245	0.00235599	interval width	0.012415505749721794	0.15	True
+ubiquitination_k split 2	AP share	0.23433272235314656	0.2343327223531465	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 2	AP_base_O	0.5741575304711635	0.5741575304711635	absolute	0.0	1e-12	True
+ubiquitination_k split 2	AP_aug_O	0.705173099624632	0.705173099624632	absolute	0.0	1e-12	True
+ubiquitination_k split 2	AP_base_U	0.46903342198100073	0.4690334219810007	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 2	AP_aug_U	0.39692048568887284	0.3969204856888728	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 2	AP_base_target	0.5058652323212286	0.5058652323212286	absolute	0.0	1e-12	True
+ubiquitination_k split 2	AP_aug_target	0.47853235773000047	0.4785323577300004	absolute	5.551115123125783e-17	1e-12	True
+ubiquitination_k split 2	dAP_O	0.13101556915346857	0.1310155691534685	absolute	8.326672684688674e-17	1e-12	True
+ubiquitination_k split 2	dAP_O_lo	0.10682689833024668	0.1084182147228902	interval width	0.03504777915269551	0.15	True
+ubiquitination_k split 2	dAP_O_hi	0.1521639860955035	0.1538224152489922	interval width	0.036525897037550784	0.15	True
+ubiquitination_k split 2	dAP_U	-0.0721129362921279	-0.0721129362921279	absolute	0.0	1e-12	True
+ubiquitination_k split 2	dAP_U_lo	-0.09810279002463612	-0.0984025544817848	interval width	0.005662795693209796	0.15	True
+ubiquitination_k split 2	dAP_U_hi	-0.04523613390161904	-0.0454667832852151	interval width	0.004357155442953167	0.15	True
+ubiquitination_k split 2	dAP_target	-0.02733287459122813	-0.0273328745912281	absolute	2.7755575615628914e-17	1e-12	True
+ubiquitination_k split 2	dAP_target_lo	-0.0484509195917813	-0.0486202051724507	interval width	0.004008904213670527	0.15	True
+ubiquitination_k split 2	dAP_target_hi	-0.006200570092789016	-0.0063928104414594	interval width	0.004552503177026359	0.15	True
+ubiquitination_k split 2	G_AP	-0.1583484437446967	-0.1583484437446967	absolute	0.0	1e-12	True
+ubiquitination_k split 2	G_AP_lo	-0.18242614927797676	-0.1818230267197509	interval width	0.012225049998533579	0.15	True
+ubiquitination_k split 2	G_AP_hi	-0.13182549857769824	-0.1324880499058964	interval width	0.013429647098001948	0.15	True
+ubiquitination_k mean	W_R	0.6147937735285055	0.6147937735286666	relative	2.6202828950023315e-13	1e-10	True
+ubiquitination_k mean	W_R_lo	0.5897981737782015	0.590411	interval width	0.012370081786772166	0.15	True
+ubiquitination_k mean	W_R_hi	0.6388440238251823	0.639952	interval width	0.022364832660172716	0.15	True
+ubiquitination_k mean	delta_O	0.04526091651432851	0.04526091651433334	relative	1.0670288030049109e-13	1e-10	True
+ubiquitination_k mean	delta_O_lo	0.03915009167148557	0.0394447	interval width	0.02590532675440103	0.15	True
+ubiquitination_k mean	delta_O_hi	0.051138190440717615	0.0508172	interval width	0.028225143171476397	0.15	True
+ubiquitination_k mean	delta_U	-0.04697055913519251	-0.046970559135200006	relative	1.5954686412501648e-13	1e-10	True
+ubiquitination_k mean	delta_U_lo	-0.058940674054384266	-0.0587279	interval width	0.008918988040235361	0.15	True
+ubiquitination_k mean	delta_U_hi	-0.03520198700949973	-0.0348716	interval width	0.013849046562112687	0.15	True
+ubiquitination_k mean	c	0.09223147564952101	0.09223147564966666	relative	1.5791505233662507e-12	1e-10	True
+ubiquitination_k mean	c_lo	0.07880774169011055	0.0792412	interval width	0.01629432256048256	0.15	True
+ubiquitination_k mean	c_hi	0.10557171003041868	0.105843	interval width	0.010198180934422702	0.15	True
+ubiquitination_k mean	c_star	0.07362834297817387	0.0736283429781633	relative	1.4362504820583716e-13	1e-10	True
+ubiquitination_k mean	c_star_lo	0.0629055147455047	0.0633115	interval width	0.01982911442182412	0.15	True
+ubiquitination_k mean	c_star_hi	0.08438714566844499	0.0837857	interval width	0.029375783593253265	0.15	True
+ubiquitination_k mean	delta_R	-0.011390150843443504	-0.01139015084346	relative	1.4482236240562909e-12	1e-10	True
+ubiquitination_k mean	delta_R_lo	-0.017967481355974042	-0.0178136	interval width	0.011616317352913375	0.15	True
+ubiquitination_k mean	delta_R_hi	-0.004403731259536376	-0.0045666	interval width	0.012294764132529903	0.15	True
+ubiquitination_k mean	c_star (calibration summary)	0.07362834297817387	0.0736283	relative	5.837181339360136e-07	1e-05	True
+ubiquitination_k mean	Table 1(C) W_R as displayed	0.615	0.615	equal			True
+ubiquitination_k mean	Table 1(C) Delta_O,R as displayed	+0.0453	+0.0453	equal			True
+ubiquitination_k mean	Table 1(C) Delta_U,R as displayed	−0.0470	−0.0470	equal			True
+ubiquitination_k mean	Table 1(C) c_R as displayed	0.0922	0.0922	equal			True
+ubiquitination_k mean	Table 1(C) c_R* as displayed	0.0736	0.0736	equal			True
+ubiquitination_k mean	Table 1(C) Delta_R as displayed	−0.0114	−0.0114	equal			True
+ubiquitination_k mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+ubiquitination_k mean	h (3 tiers)	0.03169662607290028	0.0316966	relative	8.225771938701613e-07	1e-05	True
+ubiquitination_k mean	Extended Data Table 3 h as displayed	0.032	0.032	equal			True
+ubiquitination_k mean	h_lo	0.019679836245657514	0.020398	interval width	0.02894339408216297	0.15	True
+ubiquitination_k mean	h_hi	0.04471036097360756	0.0452107	interval width	0.02016463449735173	0.15	True
+ubiquitination_k mean	dAP_O	0.1369465612151315	0.1369465612151315	absolute	0.0	1e-12	True
+ubiquitination_k mean	dAP_O_lo	0.12198157196615059	0.1226938658791115	interval width	0.02586042933853387	0.15	True
+ubiquitination_k mean	dAP_O_hi	0.15071693000873276	0.1502376434257414	interval width	0.01740090233374746	0.15	True
+ubiquitination_k mean	dAP_U	-0.07351394351617639	-0.0735139435161763	absolute	9.71445146547012e-17	1e-12	True
+ubiquitination_k mean	dAP_U_lo	-0.08771402539696983	-0.0871623864552239	interval width	0.019635430800788455	0.15	True
+ubiquitination_k mean	dAP_U_hi	-0.05919475108174422	-0.0590683279472849	interval width	0.00449999541446081	0.15	True
+ubiquitination_k mean	dAP_target	-0.0310083152106988	-0.0310083152106987	absolute	1.0061396160665481e-16	1e-12	True
+ubiquitination_k mean	dAP_target_lo	-0.04208689884662669	-0.0419054521163133	interval width	0.008040330639284943	0.15	True
+ubiquitination_k mean	dAP_target_hi	-0.019175602411999698	-0.0193383788883988	interval width	0.007213007852420715	0.15	True
+ubiquitination_k mean	G_AP	-0.1679548764258303	-0.1679548764258302	absolute	8.326672684688674e-17	1e-12	True
+ubiquitination_k mean	G_AP_lo	-0.1818866480890657	-0.1820536496098331	interval width	0.005680659426199824	0.15	True
+ubiquitination_k mean	G_AP_hi	-0.15146347842957725	-0.1526553864439105	interval width	0.04054348406931958	0.15	True
+sumoylation_k	input rows	70586	70586	equal			True
+sumoylation_k	base read back exactly	True	True	equal			True
+sumoylation_k	aug read back exactly	True	True	equal			True
+sumoylation_k	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+sumoylation_k split 0	n_pos	3742	3742	equal			True
+sumoylation_k split 0	n_O	4122	4122	equal			True
+sumoylation_k split 0	n_U	14026	14026	equal			True
+sumoylation_k split 0	proteins	629	629	equal			True
+sumoylation_k split 0	W_R	0.7728675336125193	0.772867533613	relative	6.220038347521119e-13	1e-11	True
+sumoylation_k split 0	delta_O	0.03291566728412498	0.0329156672841	relative	7.589096656756123e-13	1e-11	True
+sumoylation_k split 0	delta_U	-0.10808257482877304	-0.108082574829	relative	2.0998513605738225e-12	1e-11	True
+sumoylation_k split 0	c	0.14099824211289802	0.140998242113	relative	7.232287671366553e-13	1e-11	True
+sumoylation_k split 0	delta_R	-0.07605729634137136	-0.0760572963414	relative	3.7660757630346485e-13	1e-11	True
+sumoylation_k split 0	c_star	0.04258901539086698	0.042589	relative	3.6138127161277924e-07	1e-05	True
+sumoylation_k split 0	h (3 tiers)	0.03624042992012222	0.0362404	relative	8.256013239391397e-07	1e-05	True
+sumoylation_k split 0	W_R_lo	0.7252987670037364	0.725991	interval width	0.007392334596267089	0.15	True
+sumoylation_k split 0	W_R_hi	0.8184875147821237	0.819633	interval width	0.012232600946971183	0.15	True
+sumoylation_k split 0	delta_O_lo	0.011013587164728448	0.0119721	interval width	0.022546346653295496	0.15	True
+sumoylation_k split 0	delta_O_hi	0.05430849880216787	0.0544851	interval width	0.004154051650839298	0.15	True
+sumoylation_k split 0	delta_U_lo	-0.14155748536115065	-0.143515	interval width	0.028581988281828064	0.15	True
+sumoylation_k split 0	delta_U_hi	-0.073520705834837	-0.0750273	interval width	0.021998025414242388	0.15	True
+sumoylation_k split 0	c_lo	0.10471972282860087	0.104566	interval width	0.0021472667774949505	0.15	True
+sumoylation_k split 0	c_hi	0.1765219884250864	0.176156	interval width	0.00511228418894251	0.15	True
+sumoylation_k split 0	c_star_lo	0.014194912833673376	0.0150529	interval width	0.015410165586800648	0.15	True
+sumoylation_k split 0	c_star_hi	0.07086291188859253	0.0707296	interval width	0.002394392781765621	0.15	True
+sumoylation_k split 0	delta_R_lo	-0.10213977146433878	-0.102916	interval width	0.014723634446598225	0.15	True
+sumoylation_k split 0	delta_R_hi	-0.04922168258053235	-0.0501961	interval width	0.01848291479057535	0.15	True
+sumoylation_k split 0	AP share	0.17094563727729556	0.1709456372772955	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 0	AP_base_O	0.5199524228702322	0.5199524228702322	absolute	0.0	1e-12	True
+sumoylation_k split 0	AP_aug_O	0.6412534943697283	0.6412534943697283	absolute	0.0	1e-12	True
+sumoylation_k split 0	AP_base_U	0.396407063981017	0.396407063981017	absolute	0.0	1e-12	True
+sumoylation_k split 0	AP_aug_U	0.262489346166965	0.262489346166965	absolute	0.0	1e-12	True
+sumoylation_k split 0	AP_base_target	0.41878060146912444	0.4187806014691244	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 0	AP_aug_target	0.3010152094046552	0.3010152094046552	absolute	0.0	1e-12	True
+sumoylation_k split 0	dAP_O	0.1213010714994961	0.1213010714994961	absolute	0.0	1e-12	True
+sumoylation_k split 0	dAP_O_lo	0.08177716016341388	0.0820247664961662	interval width	0.003111737137507446	0.15	True
+sumoylation_k split 0	dAP_O_hi	0.16328227778116586	0.1615965046638252	interval width	0.02118557613745617	0.15	True
+sumoylation_k split 0	dAP_U	-0.13391771781405198	-0.1339177178140519	absolute	8.326672684688674e-17	1e-12	True
+sumoylation_k split 0	dAP_U_lo	-0.1614905570191307	-0.1614268239837601	interval width	0.0010929107527042606	0.15	True
+sumoylation_k split 0	dAP_U_hi	-0.10316641287670603	-0.1031118744666959	interval width	0.000935238913208194	0.15	True
+sumoylation_k split 0	dAP_target	-0.11776539206446923	-0.1177653920644692	absolute	2.7755575615628914e-17	1e-12	True
+sumoylation_k split 0	dAP_target_lo	-0.144307658909493	-0.1440657179407575	interval width	0.004375915505344132	0.15	True
+sumoylation_k split 0	dAP_target_hi	-0.08869489859635214	-0.0887764948193321	interval width	0.0014758070085513174	0.15	True
+sumoylation_k split 0	G_AP	-0.23906646356396533	-0.2390664635639653	absolute	2.7755575615628914e-17	1e-12	True
+sumoylation_k split 0	G_AP_lo	-0.27961875744847564	-0.2792378255104699	interval width	0.004504705004306501	0.15	True
+sumoylation_k split 0	G_AP_hi	-0.19486117752398735	-0.1946746992587872	interval width	0.0022051959697557497	0.15	True
+sumoylation_k split 1	n_pos	4235	4235	equal			True
+sumoylation_k split 1	n_O	6053	6053	equal			True
+sumoylation_k split 1	n_U	16116	16116	equal			True
+sumoylation_k split 1	proteins	649	649	equal			True
+sumoylation_k split 1	W_R	0.7269610717668816	0.726961071767	relative	1.6280070422116668e-13	1e-11	True
+sumoylation_k split 1	delta_O	0.01799944644814966	0.0179994464481	relative	2.7588734112739304e-12	1e-11	True
+sumoylation_k split 1	delta_U	-0.09777861976467539	-0.0977786197647	relative	2.516431285537335e-13	1e-11	True
+sumoylation_k split 1	c	0.11577806621282505	0.115778066213	relative	1.5111434887091936e-12	1e-11	True
+sumoylation_k split 1	delta_R	-0.06616670065302262	-0.066166700653	relative	3.4187580616069207e-13	1e-11	True
+sumoylation_k split 1	c_star	0.02475984911324335	0.0247598	relative	1.9835880479927234e-06	1e-05	True
+sumoylation_k split 1	h (3 tiers)	0.044185501742629474	0.0441855	relative	3.9438944252745296e-08	1e-05	True
+sumoylation_k split 1	W_R_lo	0.6801005991310616	0.678451	interval width	0.01727401284935025	0.15	True
+sumoylation_k split 1	W_R_hi	0.771004976116657	0.773947	interval width	0.030807823189904084	0.15	True
+sumoylation_k split 1	delta_O_lo	0.0005191063297066092	-0.000248803	interval width	0.022343728546189	0.15	True
+sumoylation_k split 1	delta_O_hi	0.034975904274309966	0.0341192	interval width	0.024927380107303977	0.15	True
+sumoylation_k split 1	delta_U_lo	-0.12457501132347795	-0.123836	interval width	0.01470388390432774	0.15	True
+sumoylation_k split 1	delta_U_hi	-0.07293214585734897	-0.0735764	interval width	0.012818529050191938	0.15	True
+sumoylation_k split 1	c_lo	0.08273827215715643	0.0834091	interval width	0.010041596392533656	0.15	True
+sumoylation_k split 1	c_hi	0.14986266861770364	0.150214	interval width	0.005259066060967741	0.15	True
+sumoylation_k split 1	c_star_lo	0.002840306455353929	0.00274737	interval width	0.002069972721243267	0.15	True
+sumoylation_k split 1	c_star_hi	0.04822235682095257	0.0476448	interval width	0.012863917176385591	0.15	True
+sumoylation_k split 1	delta_R_lo	-0.08404571267109766	-0.0835386	interval width	0.014897333208902738	0.15	True
+sumoylation_k split 1	delta_R_hi	-0.049537499230792585	-0.0494981	interval width	0.0011574222115592295	0.15	True
+sumoylation_k split 1	AP share	0.16039236479321314	0.1603923647932131	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 1	AP_base_O	0.5203416375516788	0.5203416375516788	absolute	0.0	1e-12	True
+sumoylation_k split 1	AP_aug_O	0.557451068532009	0.557451068532009	absolute	0.0	1e-12	True
+sumoylation_k split 1	AP_base_U	0.37995614972078956	0.3799561497207895	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 1	AP_aug_U	0.2439087038487402	0.2439087038487402	absolute	0.0	1e-12	True
+sumoylation_k split 1	AP_base_target	0.4096438420197024	0.4096438420197024	absolute	0.0	1e-12	True
+sumoylation_k split 1	AP_aug_target	0.28546792660577247	0.2854679266057724	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 1	dAP_O	0.03710943098033015	0.0371094309803301	absolute	4.85722573273506e-17	1e-12	True
+sumoylation_k split 1	dAP_O_lo	-0.012862737471730135	-0.014058984795002	interval width	0.011312174361623822	0.15	True
+sumoylation_k split 1	dAP_O_hi	0.09126431860023469	0.0916896789924034	interval width	0.004022371318316118	0.15	True
+sumoylation_k split 1	dAP_U	-0.13604744587204937	-0.1360474458720493	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 1	dAP_U_lo	-0.16547084006109902	-0.165089599130286	interval width	0.006263361648128237	0.15	True
+sumoylation_k split 1	dAP_U_hi	-0.10570488054159674	-0.104221178586991	interval width	0.02437556193117259	0.15	True
+sumoylation_k split 1	dAP_target	-0.12417591541392992	-0.1241759154139299	absolute	1.3877787807814457e-17	1e-12	True
+sumoylation_k split 1	dAP_target_lo	-0.15093621643106558	-0.1503400063920947	interval width	0.010606078204498904	0.15	True
+sumoylation_k split 1	dAP_target_hi	-0.09566997968085868	-0.0941260102782442	interval width	0.027465925024925585	0.15	True
+sumoylation_k split 1	G_AP	-0.16128534639426007	-0.16128534639426	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 1	G_AP_lo	-0.22063204627133404	-0.2241270549216289	interval width	0.028504982773409748	0.15	True
+sumoylation_k split 1	G_AP_hi	-0.1026906477629879	-0.1015166089488248	interval width	0.009575357179791277	0.15	True
+sumoylation_k split 2	n_pos	3636	3636	equal			True
+sumoylation_k split 2	n_O	3660	3660	equal			True
+sumoylation_k split 2	n_U	14996	14996	equal			True
+sumoylation_k split 2	proteins	604	604	equal			True
+sumoylation_k split 2	W_R	0.8038164665523156	0.803816466552	relative	3.9267223182782737e-13	1e-11	True
+sumoylation_k split 2	delta_O	0.05546778721588008	0.0554677872159	relative	3.5903046621815055e-13	1e-11	True
+sumoylation_k split 2	delta_U	-0.08413888368031253	-0.0841388836803	relative	1.4893996499968508e-13	1e-11	True
+sumoylation_k split 2	c	0.1396066708961926	0.139606670896	relative	1.3795611481941531e-12	1e-11	True
+sumoylation_k split 2	delta_R	-0.05675035369102946	-0.056750353691	relative	5.191605267591933e-13	1e-11	True
+sumoylation_k split 2	c_star	0.06900553736326079	0.0690055	relative	5.414533738737615e-07	1e-05	True
+sumoylation_k split 2	h (3 tiers)	0.03356408894470897	0.0335641	relative	3.293784439281531e-07	1e-05	True
+sumoylation_k split 2	W_R_lo	0.7551462544624081	0.754361	interval width	0.008143090078067235	0.15	True
+sumoylation_k split 2	W_R_hi	0.8504716489993346	0.850793	interval width	0.0033324104100862493	0.15	True
+sumoylation_k split 2	delta_O_lo	0.03299824970209684	0.0335361	interval width	0.012857604184023923	0.15	True
+sumoylation_k split 2	delta_O_hi	0.07507923620918798	0.0753674	interval width	0.0068887122994509145	0.15	True
+sumoylation_k split 2	delta_U_lo	-0.11105147545618065	-0.112832	interval width	0.03135543317306897	0.15	True
+sumoylation_k split 2	delta_U_hi	-0.05544431455609878	-0.0560468	interval width	0.010609902648951156	0.15	True
+sumoylation_k split 2	c_lo	0.10362179598762927	0.102618	interval width	0.014359635895360375	0.15	True
+sumoylation_k split 2	c_hi	0.17294856266327263	0.172522	interval width	0.006102120955490711	0.15	True
+sumoylation_k split 2	c_star_lo	0.039670732849855554	0.0411816	interval width	0.0280298903592528	0.15	True
+sumoylation_k split 2	c_star_hi	0.09493710861243068	0.0950836	interval width	0.0027177356604452976	0.15	True
+sumoylation_k split 2	delta_R_lo	-0.07676815287923898	-0.077104	interval width	0.00796514423855619	0.15	True
+sumoylation_k split 2	delta_R_hi	-0.03531192555604767	-0.0349394	interval width	0.008835031188429744	0.15	True
+sumoylation_k split 2	AP share	0.16310784137807285	0.1631078413780728	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 2	AP_base_O	0.4773344172186769	0.4773344172186769	absolute	0.0	1e-12	True
+sumoylation_k split 2	AP_aug_O	0.6286028344769482	0.6286028344769482	absolute	0.0	1e-12	True
+sumoylation_k split 2	AP_base_U	0.37504664451591346	0.3750466445159134	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 2	AP_aug_U	0.26778274060623447	0.2677827406062344	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 2	AP_base_target	0.39128255915317817	0.3912825591531781	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 2	AP_aug_target	0.30041872543890097	0.3004187254389009	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k split 2	dAP_O	0.15126841725827128	0.1512684172582712	absolute	8.326672684688674e-17	1e-12	True
+sumoylation_k split 2	dAP_O_lo	0.09616893885047474	0.0968807573117583	interval width	0.006798761752134577	0.15	True
+sumoylation_k split 2	dAP_O_hi	0.2009023409666283	0.2015790078512877	interval width	0.006463019975715278	0.15	True
+sumoylation_k split 2	dAP_U	-0.10726390390967899	-0.1072639039096789	absolute	9.71445146547012e-17	1e-12	True
+sumoylation_k split 2	dAP_U_lo	-0.13421237903177674	-0.1357496165769765	interval width	0.025119257274547002	0.15	True
+sumoylation_k split 2	dAP_U_hi	-0.07400897456726102	-0.0745520449928265	interval width	0.008874051886498908	0.15	True
+sumoylation_k split 2	dAP_target	-0.0908638337142772	-0.0908638337142772	absolute	0.0	1e-12	True
+sumoylation_k split 2	dAP_target_lo	-0.11628979697961556	-0.1174376526111367	interval width	0.020547952099056938	0.15	True
+sumoylation_k split 2	dAP_target_hi	-0.0602115406934593	-0.0615753639515371	interval width	0.02441402403665102	0.15	True
+sumoylation_k split 2	G_AP	-0.24213225097254848	-0.2421322509725484	absolute	8.326672684688674e-17	1e-12	True
+sumoylation_k split 2	G_AP_lo	-0.2981207389414357	-0.298047234622141	interval width	0.0006347532736186866	0.15	True
+sumoylation_k split 2	G_AP_hi	-0.18125803141854502	-0.1822474075875193	interval width	0.008543848417653427	0.15	True
+sumoylation_k mean	W_R	0.7678816906439055	0.7678816906439999	relative	1.2289517805014185e-13	1e-10	True
+sumoylation_k mean	W_R_lo	0.7410659247196021	0.739836	interval width	0.022645542782479745	0.15	True
+sumoylation_k mean	W_R_hi	0.794019415775583	0.794148	interval width	0.0023675103921227784	0.15	True
+sumoylation_k mean	delta_O	0.035460966982718244	0.0354609669827	relative	5.144347045660606e-13	1e-10	True
+sumoylation_k mean	delta_O_lo	0.023908164573550144	0.0238461	interval width	0.002797970135702165	0.15	True
+sumoylation_k mean	delta_O_hi	0.04701799700886337	0.0460281	interval width	0.044626138709916364	0.15	True
+sumoylation_k mean	delta_U	-0.09666669275792032	-0.096666692758	relative	8.241968100027838e-13	1e-10	True
+sumoylation_k mean	delta_U_lo	-0.11370219894659446	-0.114399	interval width	0.019793909956183617	0.15	True
+sumoylation_k mean	delta_U_hi	-0.07945354511280568	-0.0791962	interval width	0.007310359198861666	0.15	True
+sumoylation_k mean	c	0.13212765974063856	0.13212765974066668	relative	2.1279721561569696e-13	1e-10	True
+sumoylation_k mean	c_lo	0.11137992222764022	0.111596	interval width	0.005309688471797082	0.15	True
+sumoylation_k mean	c_hi	0.15131757384123157	0.152291	interval width	0.02392004321829321	0.15	True
+sumoylation_k mean	c_star	0.04545146728912371	0.045451467289097276	relative	5.816574766603452e-13	1e-10	True
+sumoylation_k mean	c_star_lo	0.030482123985912924	0.030608	interval width	0.004278077526027689	0.15	True
+sumoylation_k mean	c_star_hi	0.06066457570063315	0.0600315	interval width	0.021515988941939113	0.15	True
+sumoylation_k mean	delta_R	-0.0663247835618078	-0.0663247835618	relative	1.1780203592401283e-13	1e-10	True
+sumoylation_k mean	delta_R_lo	-0.07835520421849997	-0.0785248	interval width	0.006867755228898734	0.15	True
+sumoylation_k mean	delta_R_hi	-0.05337849502788701	-0.0538303	interval width	0.018295773233432032	0.15	True
+sumoylation_k mean	c_star (calibration summary)	0.04545146728912371	0.0454515	relative	7.196874973416601e-07	1e-05	True
+sumoylation_k mean	Table 1(C) W_R as displayed	0.768	0.768	equal			True
+sumoylation_k mean	Table 1(C) Delta_O,R as displayed	+0.0355	+0.0355	equal			True
+sumoylation_k mean	Table 1(C) Delta_U,R as displayed	−0.0967	−0.0967	equal			True
+sumoylation_k mean	Table 1(C) c_R as displayed	0.1321	0.1321	equal			True
+sumoylation_k mean	Table 1(C) c_R* as displayed	0.0455	0.0455	equal			True
+sumoylation_k mean	Table 1(C) Delta_R as displayed	−0.0663	−0.0663	equal			True
+sumoylation_k mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+sumoylation_k mean	h (3 tiers)	0.03799667353582022	0.0379967	relative	6.964862679690772e-07	1e-05	True
+sumoylation_k mean	Extended Data Table 3 h as displayed	0.038	0.038	equal			True
+sumoylation_k mean	h_lo	0.024735838676461404	0.0254372	interval width	0.020561027566857695	0.15	True
+sumoylation_k mean	h_hi	0.05840247670386472	0.0595484	interval width	0.033593755016982196	0.15	True
+sumoylation_k mean	dAP_O	0.10322630657936584	0.1032263065793658	absolute	4.163336342344337e-17	1e-12	True
+sumoylation_k mean	dAP_O_lo	0.07435384023944515	0.0751287511355388	interval width	0.013700627271630674	0.15	True
+sumoylation_k mean	dAP_O_hi	0.1316570358325103	0.1316890005847172	interval width	0.000565145177367453	0.15	True
+sumoylation_k mean	dAP_U	-0.1257430225319268	-0.1257430225319268	absolute	0.0	1e-12	True
+sumoylation_k mean	dAP_U_lo	-0.14139771562928588	-0.1422350024377951	interval width	0.023525028181250233	0.15	True
+sumoylation_k mean	dAP_U_hi	-0.10695687447861406	-0.1066436823314688	interval width	0.008799677736302584	0.15	True
+sumoylation_k mean	dAP_target	-0.11093504706422545	-0.1109350470642254	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k mean	dAP_target_lo	-0.12578746585949865	-0.1258046541896388	interval width	0.0005226655406508592	0.15	True
+sumoylation_k mean	dAP_target_hi	-0.09309303940226304	-0.0929187476140213	interval width	0.005299893066380217	0.15	True
+sumoylation_k mean	G_AP	-0.21416135364359126	-0.2141613536435912	absolute	5.551115123125783e-17	1e-12	True
+sumoylation_k mean	G_AP_lo	-0.24484578284088374	-0.2448614589475925	interval width	0.000253907128746412	0.15	True
+sumoylation_k mean	G_AP_hi	-0.18128598548871175	-0.1831219292771619	interval width	0.029736925406632107	0.15	True
+acetylation_k	input rows	59380	59380	equal			True
+acetylation_k	base read back exactly	True	True	equal			True
+acetylation_k	aug read back exactly	True	True	equal			True
+acetylation_k	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+acetylation_k split 0	n_pos	3170	3170	equal			True
+acetylation_k split 0	n_O	2877	2877	equal			True
+acetylation_k split 0	n_U	13400	13400	equal			True
+acetylation_k split 0	proteins	678	678	equal			True
+acetylation_k split 0	W_R	0.8232475271855993	0.823247527186	relative	4.867059740304469e-13	1e-11	True
+acetylation_k split 0	delta_O	0.03840417145006236	0.0384041714501	relative	9.800123037075652e-13	1e-11	True
+acetylation_k split 0	delta_U	-0.19559149442064128	-0.195591494421	relative	1.83399109617864e-12	1e-11	True
+acetylation_k split 0	c	0.23399566587070364	0.233995665871	relative	1.266579170688889e-12	1e-11	True
+acetylation_k split 0	delta_R	-0.15423218185014215	-0.15423218185	relative	9.215735718883345e-13	1e-11	True
+acetylation_k split 0	c_star	0.04664960438004963	0.0466496	relative	9.389254417078694e-08	1e-05	True
+acetylation_k split 0	h (3 tiers)	0.04120882643508472	0.0412088	relative	6.414912524845348e-07	1e-05	True
+acetylation_k split 0	W_R_lo	0.7785136768695646	0.776834	interval width	0.01962674974076729	0.15	True
+acetylation_k split 0	W_R_hi	0.8660145446444206	0.862415	interval width	0.042060090959682425	0.15	True
+acetylation_k split 0	delta_O_lo	0.02086310432433531	0.0199476	interval width	0.025936068794291816	0.15	True
+acetylation_k split 0	delta_O_hi	0.05521362495716281	0.0552461	interval width	0.0009200119788996478	0.15	True
+acetylation_k split 0	delta_U_lo	-0.2295138945892648	-0.230824	interval width	0.019420765364668937	0.15	True
+acetylation_k split 0	delta_U_hi	-0.16229481868590234	-0.163365	interval width	0.015864174003434206	0.15	True
+acetylation_k split 0	c_lo	0.1944353611010235	0.196251	interval width	0.023300124467128393	0.15	True
+acetylation_k split 0	c_hi	0.27246207253547927	0.274175	interval width	0.021982026904685727	0.15	True
+acetylation_k split 0	c_star_lo	0.025465412878350926	0.0243976	interval width	0.024685490995636005	0.15	True
+acetylation_k split 0	c_star_hi	0.06733580164005673	0.0676543	interval width	0.007362983305320795	0.15	True
+acetylation_k split 0	delta_R_lo	-0.1782670244167283	-0.178698	interval width	0.00890776700573992	0.15	True
+acetylation_k split 0	delta_R_hi	-0.13062199825161663	-0.130316	interval width	0.006324630061110452	0.15	True
+acetylation_k split 0	AP share	0.1630071476320255	0.1630071476320255	absolute	0.0	1e-12	True
+acetylation_k split 0	AP_base_O	0.5033887201003179	0.5033887201003179	absolute	0.0	1e-12	True
+acetylation_k split 0	AP_aug_O	0.6581313369962832	0.6581313369962832	absolute	0.0	1e-12	True
+acetylation_k split 0	AP_base_U	0.41902354608054315	0.4190235460805431	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 0	AP_aug_U	0.20022056821644207	0.200220568216442	absolute	8.326672684688674e-17	1e-12	True
+acetylation_k split 0	AP_base_target	0.4315916958451705	0.4315916958451705	absolute	0.0	1e-12	True
+acetylation_k split 0	AP_aug_target	0.22579820814207674	0.2257982081420767	absolute	2.7755575615628914e-17	1e-12	True
+acetylation_k split 0	dAP_O	0.15474261689596536	0.1547426168959653	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 0	dAP_O_lo	0.100093009673456	0.0971415731459607	interval width	0.025886333724079707	0.15	True
+acetylation_k split 0	dAP_O_hi	0.21066165054813607	0.2111568121888633	interval width	0.004342942617880399	0.15	True
+acetylation_k split 0	dAP_U	-0.21880297786410108	-0.218802977864101	absolute	8.326672684688674e-17	1e-12	True
+acetylation_k split 0	dAP_U_lo	-0.23889911049250154	-0.2386380663287312	interval width	0.00648394165783409	0.15	True
+acetylation_k split 0	dAP_U_hi	-0.19728958874469263	-0.1983779625915322	interval width	0.027033557934773855	0.15	True
+acetylation_k split 0	dAP_target	-0.20579348770309375	-0.2057934877030937	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 0	dAP_target_lo	-0.22432950815094393	-0.224879116391785	interval width	0.014069129192743644	0.15	True
+acetylation_k split 0	dAP_target_hi	-0.18522610504725145	-0.1858142792357978	interval width	0.015056358386897728	0.15	True
+acetylation_k split 0	G_AP	-0.3605361045990591	-0.3605361045990591	absolute	0.0	1e-12	True
+acetylation_k split 0	G_AP_lo	-0.41806314794203714	-0.418112516138033	interval width	0.00042296367637225367	0.15	True
+acetylation_k split 0	G_AP_hi	-0.3040736956134906	-0.3013928100410231	interval width	0.022968577133319366	0.15	True
+acetylation_k split 1	n_pos	3283	3283	equal			True
+acetylation_k split 1	n_O	2971	2971	equal			True
+acetylation_k split 1	n_U	13316	13316	equal			True
+acetylation_k split 1	proteins	650	650	equal			True
+acetylation_k split 1	W_R	0.8175845766562289	0.817584576656	relative	2.7986947394620416e-13	1e-11	True
+acetylation_k split 1	delta_O	0.020042356855430543	0.0200423568554	relative	1.5238498016174617e-12	1e-11	True
+acetylation_k split 1	delta_U	-0.19927970784804283	-0.199279707848	relative	2.149082495021594e-13	1e-11	True
+acetylation_k split 1	c	0.21932206470347337	0.219322064703	relative	2.1583388920106046e-12	1e-11	True
+acetylation_k split 1	delta_R	-0.15927198056652875	-0.159271980567	relative	2.958850117265418e-12	1e-11	True
+acetylation_k split 1	c_star	0.024514108298617998	0.0245141	relative	3.3852427776842617e-07	1e-05	True
+acetylation_k split 1	h (3 tiers)	0.018385407477648608	0.0183854	relative	4.067166669178185e-07	1e-05	True
+acetylation_k split 1	W_R_lo	0.7617406856729286	0.760592	interval width	0.010681572944964943	0.15	True
+acetylation_k split 1	W_R_hi	0.8678611153978018	0.868131	interval width	0.002509643963568881	0.15	True
+acetylation_k split 1	delta_O_lo	-0.008635558228424892	-0.00619746	interval width	0.043495557288457255	0.15	True
+acetylation_k split 1	delta_O_hi	0.047484380941030545	0.0498565	interval width	0.04231849202035776	0.15	True
+acetylation_k split 1	delta_U_lo	-0.2353109537118193	-0.236909	interval width	0.02194606051033029	0.15	True
+acetylation_k split 1	delta_U_hi	-0.16184381534524936	-0.164092	interval width	0.030874447653029217	0.15	True
+acetylation_k split 1	c_lo	0.17563963055337867	0.178977	interval width	0.039654112861164534	0.15	True
+acetylation_k split 1	c_hi	0.26126129575848817	0.263139	interval width	0.02231059434794617	0.15	True
+acetylation_k split 1	c_star_lo	0.0019116299137893204	0.00169246	interval width	0.0037593441409186075	0.15	True
+acetylation_k split 1	c_star_hi	0.057472526943642355	0.0599925	interval width	0.0432242080169695	0.15	True
+acetylation_k split 1	delta_R_lo	-0.18674002455402774	-0.186388	interval width	0.00638929421423963	0.15	True
+acetylation_k split 1	delta_R_hi	-0.13044292907803345	-0.131292	interval width	0.015410754355425767	0.15	True
+acetylation_k split 1	AP share	0.16775677056719468	0.1677567705671946	absolute	8.326672684688674e-17	1e-12	True
+acetylation_k split 1	AP_base_O	0.4978281580278943	0.4978281580278943	absolute	0.0	1e-12	True
+acetylation_k split 1	AP_aug_O	0.6098228700017302	0.6098228700017302	absolute	0.0	1e-12	True
+acetylation_k split 1	AP_base_U	0.3451642849802338	0.3451642849802338	absolute	0.0	1e-12	True
+acetylation_k split 1	AP_aug_U	0.19391014224474987	0.1939101422447498	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 1	AP_base_target	0.3643446678957104	0.3643446678957104	absolute	0.0	1e-12	True
+acetylation_k split 1	AP_aug_target	0.21875242158638716	0.2187524215863871	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 1	dAP_O	0.11199471197383587	0.1119947119738358	absolute	6.938893903907228e-17	1e-12	True
+acetylation_k split 1	dAP_O_lo	0.048952487036459595	0.0518719196349896	interval width	0.024104984148160383	0.15	True
+acetylation_k split 1	dAP_O_hi	0.17226366699957343	0.1729851541671436	interval width	0.005957129048342172	0.15	True
+acetylation_k split 1	dAP_U	-0.15125414273548396	-0.1512541427354839	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 1	dAP_U_lo	-0.17411161415295529	-0.1751336167743311	interval width	0.021735321670075573	0.15	True
+acetylation_k split 1	dAP_U_hi	-0.12712552299929775	-0.1281132580748386	interval width	0.021006540631760464	0.15	True
+acetylation_k split 1	dAP_target	-0.14559224630932324	-0.1455922463093232	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 1	dAP_target_lo	-0.16792390547700442	-0.167716355819022	interval width	0.004683174413365551	0.15	True
+acetylation_k split 1	dAP_target_hi	-0.12146606041782089	-0.1233981990170709	interval width	0.04359699813068373	0.15	True
+acetylation_k split 1	G_AP	-0.25758695828315914	-0.2575869582831591	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 1	G_AP_lo	-0.31803351679113945	-0.320720962604797	interval width	0.02164434376592715	0.15	True
+acetylation_k split 1	G_AP_hi	-0.19252527436425684	-0.1965570774475044	interval width	0.03247162472517674	0.15	True
+acetylation_k split 2	n_pos	3522	3522	equal			True
+acetylation_k split 2	n_O	3276	3276	equal			True
+acetylation_k split 2	n_U	13565	13565	equal			True
+acetylation_k split 2	proteins	689	689	equal			True
+acetylation_k split 2	W_R	0.805474734279437	0.805474734279	relative	5.426548918212541e-13	1e-11	True
+acetylation_k split 2	delta_O	0.023344021427496697	0.0233440214275	relative	1.4148862519329697e-13	1e-11	True
+acetylation_k split 2	delta_U	-0.27801106121848385	-0.278011061218	relative	1.7403451215642386e-12	1e-11	True
+acetylation_k split 2	c	0.30135508264598054	0.301355082646	relative	6.465599953082496e-14	1e-11	True
+acetylation_k split 2	delta_R	-0.21938988369053228	-0.219389883691	relative	2.1318631325668075e-12	1e-11	True
+acetylation_k split 2	c_star	0.028981692949537185	0.0289817	relative	2.4327292099040353e-07	1e-05	True
+acetylation_k split 2	h (3 tiers)	0.04113268400173076	0.0411327	relative	3.889428421690902e-07	1e-05	True
+acetylation_k split 2	W_R_lo	0.7599869837645494	0.760577	interval width	0.00654025734041123	0.15	True
+acetylation_k split 2	W_R_hi	0.8514163168923088	0.85079	interval width	0.006942645653162425	0.15	True
+acetylation_k split 2	delta_O_lo	-0.004726079473497563	-0.00497185	interval width	0.004411870512810167	0.15	True
+acetylation_k split 2	delta_O_hi	0.0510990478393999	0.0507348	interval width	0.006538677867003345	0.15	True
+acetylation_k split 2	delta_U_lo	-0.31920673013587586	-0.319923	interval width	0.008470652019585762	0.15	True
+acetylation_k split 2	delta_U_hi	-0.23489268735745647	-0.235364	interval width	0.005573772662206504	0.15	True
+acetylation_k split 2	c_lo	0.2527578831736372	0.25498	interval width	0.023744877022138712	0.15	True
+acetylation_k split 2	c_hi	0.34524235277922266	0.348563	interval width	0.035483444864744126	0.15	True
+acetylation_k split 2	c_star_lo	0.002510087601777746	0.00137519	interval width	0.01825976614413944	0.15	True
+acetylation_k split 2	c_star_hi	0.06336891860075419	0.0635281	interval width	0.0025611254444210464	0.15	True
+acetylation_k split 2	delta_R_lo	-0.2499382762665882	-0.248174	interval width	0.02914569353225852	0.15	True
+acetylation_k split 2	delta_R_hi	-0.18845716073397056	-0.187641	interval width	0.013482905753399983	0.15	True
+acetylation_k split 2	AP share	0.17296076216667486	0.1729607621666748	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 2	AP_base_O	0.5198851702473087	0.5198851702473087	absolute	0.0	1e-12	True
+acetylation_k split 2	AP_aug_O	0.6381903662450699	0.6381903662450699	absolute	0.0	1e-12	True
+acetylation_k split 2	AP_base_U	0.42804365632391195	0.4280436563239119	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 2	AP_aug_U	0.1801225452713016	0.1801225452713016	absolute	0.0	1e-12	True
+acetylation_k split 2	AP_base_target	0.4430642624283617	0.4430642624283617	absolute	0.0	1e-12	True
+acetylation_k split 2	AP_aug_target	0.20682435300240679	0.2068243530024067	absolute	8.326672684688674e-17	1e-12	True
+acetylation_k split 2	dAP_O	0.11830519599776113	0.1183051959977611	absolute	2.7755575615628914e-17	1e-12	True
+acetylation_k split 2	dAP_O_lo	0.047256013883896414	0.0473311520049805	interval width	0.0005188608420860532	0.15	True
+acetylation_k split 2	dAP_O_hi	0.1958898019691274	0.1921447802256044	interval width	0.02586097585938135	0.15	True
+acetylation_k split 2	dAP_U	-0.24792111105261036	-0.2479211110526103	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k split 2	dAP_U_lo	-0.2700930072629669	-0.2694650531423502	interval width	0.014011575234050229	0.15	True
+acetylation_k split 2	dAP_U_hi	-0.22534789752983653	-0.22464824203244	interval width	0.015611452043758228	0.15	True
+acetylation_k split 2	dAP_target	-0.23623990942595494	-0.2362399094259549	absolute	2.7755575615628914e-17	1e-12	True
+acetylation_k split 2	dAP_target_lo	-0.25789901463253195	-0.2584133572455452	interval width	0.011395480351852037	0.15	True
+acetylation_k split 2	dAP_target_hi	-0.21243035263504528	-0.2132776896710178	interval width	0.018773114069342046	0.15	True
+acetylation_k split 2	G_AP	-0.3545451054237161	-0.3545451054237161	absolute	0.0	1e-12	True
+acetylation_k split 2	G_AP_lo	-0.4268285432018135	-0.4259240744246866	interval width	0.0065072319581359174	0.15	True
+acetylation_k split 2	G_AP_hi	-0.28858093561921994	-0.2869296781981831	interval width	0.011880028734007128	0.15	True
+acetylation_k mean	W_R	0.8154356127070884	0.815435612707	relative	1.0837612606443357e-13	1e-10	True
+acetylation_k mean	W_R_lo	0.7861703236256097	0.786454	interval width	0.005160285492701995	0.15	True
+acetylation_k mean	W_R_hi	0.8434505902947339	0.841427	interval width	0.03681062148207058	0.15	True
+acetylation_k mean	delta_O	0.0272635165776632	0.027263516577666666	relative	1.2712877647782494e-13	1e-10	True
+acetylation_k mean	delta_O_lo	0.012790897337449156	0.0135062	interval width	0.024950213558482388	0.15	True
+acetylation_k mean	delta_O_hi	0.04128785033154664	0.0421754	interval width	0.030958299096359974	0.15	True
+acetylation_k mean	delta_U	-0.224294087829056	-0.22429408782899998	relative	2.497201425792431e-13	1e-10	True
+acetylation_k mean	delta_U_lo	-0.24595394161233539	-0.24597	interval width	0.0003635175475859219	0.15	True
+acetylation_k mean	delta_U_hi	-0.20233556432657993	-0.201795	interval width	0.012236883453988075	0.15	True
+acetylation_k mean	c	0.2515576044067192	0.2515576044066667	relative	2.0875357431006848e-13	1e-10	True
+acetylation_k mean	c_lo	0.2269804763928453	0.227553	interval width	0.01176361969949468	0.15	True
+acetylation_k mean	c_hi	0.2755859443597064	0.276222	interval width	0.013069009848026874	0.15	True
+acetylation_k mean	c_star	0.03338180187606827	0.03338180187607239	relative	1.2347155477773273e-13	1e-10	True
+acetylation_k mean	c_star_lo	0.019033782553715583	0.018976	interval width	0.0017717101157657168	0.15	True
+acetylation_k mean	c_star_hi	0.05022429516331783	0.05159	interval width	0.04187480335690717	0.15	True
+acetylation_k mean	delta_R	-0.17763134870240105	-0.1776313487026667	relative	1.4955052481296409e-12	1e-10	True
+acetylation_k mean	delta_R_lo	-0.19369989841944849	-0.192324	interval width	0.04332583113796926	0.15	True
+acetylation_k mean	delta_R_hi	-0.16126495136272295	-0.160567	interval width	0.02197787457010942	0.15	True
+acetylation_k mean	c_star (calibration summary)	0.03338180187606827	0.0333818	relative	5.6200332696730485e-08	1e-05	True
+acetylation_k mean	Table 1(C) W_R as displayed	0.815	0.815	equal			True
+acetylation_k mean	Table 1(C) Delta_O,R as displayed	+0.0273	+0.0273	equal			True
+acetylation_k mean	Table 1(C) Delta_U,R as displayed	−0.2243	−0.2243	equal			True
+acetylation_k mean	Table 1(C) c_R as displayed	0.2516	0.2516	equal			True
+acetylation_k mean	Table 1(C) c_R* as displayed	0.0334	0.0334	equal			True
+acetylation_k mean	Table 1(C) Delta_R as displayed	−0.1776	−0.1776	equal			True
+acetylation_k mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+acetylation_k mean	h (3 tiers)	0.03357563930482136	0.0335756	relative	1.170636455130642e-06	1e-05	True
+acetylation_k mean	Extended Data Table 3 h as displayed	0.034	0.034	equal			True
+acetylation_k mean	h_lo	0.023679454837019644	0.0236651	interval width	0.0002955999691040932	0.15	True
+acetylation_k mean	h_hi	0.07029997681869725	0.0722268	interval width	0.03967783626402587	0.15	True
+acetylation_k mean	dAP_O	0.12834750828918745	0.1283475082891874	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k mean	dAP_O_lo	0.09296328087614233	0.0935799133370779	interval width	0.008436439723458228	0.15	True
+acetylation_k mean	dAP_O_hi	0.16566302425463747	0.1666714639376187	interval width	0.013796939245310873	0.15	True
+acetylation_k mean	dAP_U	-0.20599274388406516	-0.2059927438840651	absolute	5.551115123125783e-17	1e-12	True
+acetylation_k mean	dAP_U_lo	-0.21787717234131201	-0.2189126278299168	interval width	0.040071432867882215	0.15	True
+acetylation_k mean	dAP_U_hi	-0.1928153213188634	-0.1930723866781032	interval width	0.009948256973668496	0.15	True
+acetylation_k mean	dAP_target	-0.19587521447945733	-0.1958752144794573	absolute	2.7755575615628914e-17	1e-12	True
+acetylation_k mean	dAP_target_lo	-0.20792158626422685	-0.2081660891466103	interval width	0.0098581670932173	0.15	True
+acetylation_k mean	dAP_target_hi	-0.18242837263973566	-0.1833640260377717	interval width	0.037724821275154086	0.15	True
+acetylation_k mean	G_AP	-0.3242227227686448	-0.3242227227686448	absolute	0.0	1e-12	True
+acetylation_k mean	G_AP_lo	-0.36054180899026306	-0.3625496939192579	interval width	0.027684961349614262	0.15	True
+acetylation_k mean	G_AP_hi	-0.2886648406305764	-0.2900234980673422	interval width	0.018733333808654294	0.15	True
+methylation_k	input rows	28565	28565	equal			True
+methylation_k	base read back exactly	True	True	equal			True
+methylation_k	aug read back exactly	True	True	equal			True
+methylation_k	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+methylation_k split 0	n_pos	1644	1644	equal			True
+methylation_k split 0	n_O	619	619	equal			True
+methylation_k split 0	n_U	7406	7406	equal			True
+methylation_k split 0	proteins	601	601	equal			True
+methylation_k split 0	W_R	0.9228660436137072	0.922866043614	relative	3.173557375122316e-13	1e-11	True
+methylation_k split 0	delta_O	0.10894465211529458	0.108944652115	relative	2.7039767081501177e-12	1e-11	True
+methylation_k split 0	delta_U	-0.2979336146860605	-0.297933614686	relative	2.030893858883332e-13	1e-11	True
+methylation_k split 0	c	0.4068782668013551	0.406878266801	relative	8.727544904727843e-13	1e-11	True
+methylation_k split 0	delta_R	-0.26654948420007435	-0.2665494842	relative	2.788579078355396e-13	1e-11	True
+methylation_k split 0	c_star	0.11805034205039684	0.11805	relative	2.8975044204987454e-06	1e-05	True
+methylation_k split 0	h (3 tiers)	0.06882752635828393	0.0688275	relative	3.8296151873152924e-07	1e-05	True
+methylation_k split 0	W_R_lo	0.8856196659265713	0.882064	interval width	0.046731582616889936	0.15	True
+methylation_k split 0	W_R_hi	0.9597002183998534	0.958151	interval width	0.020361144477419883	0.15	True
+methylation_k split 0	delta_O_lo	0.06156835780082705	0.0587894	interval width	0.028001944757309924	0.15	True
+methylation_k split 0	delta_O_hi	0.1609817632962051	0.158031	interval width	0.02973312901248149	0.15	True
+methylation_k split 0	delta_U_lo	-0.3468214665553261	-0.349001	interval width	0.02133910439477883	0.15	True
+methylation_k split 0	delta_U_hi	-0.24500055509835508	-0.246863	interval width	0.018234593409357108	0.15	True
+methylation_k split 0	c_lo	0.3417758147966621	0.343754	interval width	0.016547758175549786	0.15	True
+methylation_k split 0	c_hi	0.4631473982712014	0.463298	interval width	0.0012598016529361995	0.15	True
+methylation_k split 0	c_star_lo	0.06748748519583614	0.0648116	interval width	0.025546321361270097	0.15	True
+methylation_k split 0	c_star_hi	0.17193248122552637	0.169558	interval width	0.02266885759822187	0.15	True
+methylation_k split 0	delta_R_lo	-0.3050519616004055	-0.306319	interval width	0.015801833301254908	0.15	True
+methylation_k split 0	delta_R_hi	-0.22364522729995032	-0.226136	interval width	0.031063600763873725	0.15	True
+methylation_k split 0	AP share	0.1700279242941359	0.1700279242941359	absolute	0.0	1e-12	True
+methylation_k split 0	AP_base_O	0.44007789605822306	0.440077896058223	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 0	AP_aug_O	0.6984165041105042	0.6984165041105042	absolute	0.0	1e-12	True
+methylation_k split 0	AP_base_U	0.3854961949972314	0.3854961949972314	absolute	0.0	1e-12	True
+methylation_k split 0	AP_aug_U	0.1501133610571043	0.1501133610571043	absolute	0.0	1e-12	True
+methylation_k split 0	AP_base_target	0.38892582110872603	0.388925821108726	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 0	AP_aug_target	0.15913920583521138	0.1591392058352113	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 0	dAP_O	0.2583386080522811	0.2583386080522811	absolute	0.0	1e-12	True
+methylation_k split 0	dAP_O_lo	0.12504168775739843	0.1284552042906204	interval width	0.011804055418753767	0.15	True
+methylation_k split 0	dAP_O_hi	0.421987835372496	0.4176368805981313	interval width	0.015045748506340249	0.15	True
+methylation_k split 0	dAP_U	-0.23538283394012713	-0.2353828339401271	absolute	2.7755575615628914e-17	1e-12	True
+methylation_k split 0	dAP_U_lo	-0.27369267207998704	-0.2731315796465115	interval width	0.00766477637882773	0.15	True
+methylation_k split 0	dAP_U_hi	-0.19918533168218677	-0.1999275609323565	interval width	0.010139187208669034	0.15	True
+methylation_k split 0	dAP_target	-0.22978661527351465	-0.2297866152735146	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 0	dAP_target_lo	-0.2673989115301772	-0.2662285977276499	interval width	0.016159001217765763	0.15	True
+methylation_k split 0	dAP_target_hi	-0.1948434445862418	-0.1938037128751989	interval width	0.014356000885070386	0.15	True
+methylation_k split 0	G_AP	-0.4881252233257958	-0.4881252233257958	absolute	0.0	1e-12	True
+methylation_k split 0	G_AP_lo	-0.6495655752516267	-0.6433351678455379	interval width	0.022114470155936716	0.15	True
+methylation_k split 0	G_AP_hi	-0.35585654621235413	-0.361600748609803	interval width	0.020388713643974585	0.15	True
+methylation_k split 1	n_pos	1465	1465	equal			True
+methylation_k split 1	n_O	382	382	equal			True
+methylation_k split 1	n_U	7410	7410	equal			True
+methylation_k split 1	proteins	541	541	equal			True
+methylation_k split 1	W_R	0.9509753593429158	0.950975359343	relative	8.861000102806676e-14	1e-11	True
+methylation_k split 1	delta_O	0.04877329664242447	0.0487732966424	relative	5.016380189463641e-13	1e-11	True
+methylation_k split 1	delta_U	-0.24866834321298126	-0.248668343213	relative	7.534136954659245e-14	1e-11	True
+methylation_k split 1	c	0.2974416398554057	0.297441639855	relative	1.3640692827912512e-12	1e-11	True
+methylation_k split 1	delta_R	-0.23408637370261612	-0.234086373703	relative	1.6399389689671785e-12	1e-11	True
+methylation_k split 1	c_star	0.051287655524665514	0.0512877	relative	8.671735032903792e-07	1e-05	True
+methylation_k split 1	h (3 tiers)	0.16827972877684294	0.16828	relative	1.6117373251264958e-06	1e-05	True
+methylation_k split 1	W_R_lo	0.9212482754921333	0.91971	interval width	0.02673680766387279	0.15	True
+methylation_k split 1	W_R_hi	0.9774556258839942	0.977244	interval width	0.0036782751763157233	0.15	True
+methylation_k split 1	delta_O_lo	-0.10176226387382956	-0.0987208	interval width	0.01066851641434519	0.15	True
+methylation_k split 1	delta_O_hi	0.18934084174047633	0.186367	interval width	0.010431318844497463	0.15	True
+methylation_k split 1	delta_U_lo	-0.2966373513085665	-0.296751	interval width	0.0011937762358955031	0.15	True
+methylation_k split 1	delta_U_hi	-0.20015237100692143	-0.20155	interval width	0.01468082260773076	0.15	True
+methylation_k split 1	c_lo	0.12534184621353153	0.128324	interval width	0.0093611509869775	0.15	True
+methylation_k split 1	c_hi	0.445397717908117	0.446891	interval width	0.004687497737942053	0.15	True
+methylation_k split 1	c_star_lo	0.003480480348925386	0.00347096	interval width	4.964590482908801e-05	0.15	True
+methylation_k split 1	c_star_hi	0.19713354180540607	0.195236	interval width	0.009895139413347073	0.15	True
+methylation_k split 1	delta_R_lo	-0.275338315016453	-0.275188	interval width	0.0018017982193948767	0.15	True
+methylation_k split 1	delta_R_hi	-0.19221623753948114	-0.191763	interval width	0.005432874312030559	0.15	True
+methylation_k split 1	AP share	0.15825861510208492	0.1582586151020849	absolute	2.7755575615628914e-17	1e-12	True
+methylation_k split 1	AP_base_O	0.44706639517300284	0.4470663951730028	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 1	AP_aug_O	0.4398485339918695	0.4398485339918695	absolute	0.0	1e-12	True
+methylation_k split 1	AP_base_U	0.39222783277172873	0.3922278327717287	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 1	AP_aug_U	0.1630929407347994	0.1630929407347994	absolute	0.0	1e-12	True
+methylation_k split 1	AP_base_target	0.3943766320247565	0.3943766320247565	absolute	0.0	1e-12	True
+methylation_k split 1	AP_aug_target	0.16792756983224819	0.1679275698322482	absolute	2.7755575615628914e-17	1e-12	True
+methylation_k split 1	dAP_O	-0.007217861181133323	-0.0072178611811333	absolute	2.2551405187698492e-17	1e-12	True
+methylation_k split 1	dAP_O_lo	-0.13744573203788624	-0.1343753617498283	interval width	0.0054956183281839035	0.15	True
+methylation_k split 1	dAP_O_hi	0.4340686891643867	0.4243188751318967	interval width	0.017451073214764527	0.15	True
+methylation_k split 1	dAP_U	-0.22913489203692933	-0.2291348920369293	absolute	2.7755575615628914e-17	1e-12	True
+methylation_k split 1	dAP_U_lo	-0.27852959081340006	-0.2804534186273681	interval width	0.018168863409698005	0.15	True
+methylation_k split 1	dAP_U_hi	-0.17784020087917454	-0.174567443782009	interval width	0.030908315307529917	0.15	True
+methylation_k split 1	dAP_target	-0.2264490621925083	-0.2264490621925082	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 1	dAP_target_lo	-0.27491393128750213	-0.2773241437515364	interval width	0.0232127377927419	0.15	True
+methylation_k split 1	dAP_target_hi	-0.17609258304451614	-0.1734926833889463	interval width	0.02503961368250741	0.15	True
+methylation_k split 1	G_AP	-0.21923120101137497	-0.2192312010113749	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 1	G_AP_lo	-0.6542017562723382	-0.6433933237598833	interval width	0.019352868394646713	0.15	True
+methylation_k split 1	G_AP_hi	-0.084866433350342	-0.0849007896275962	interval width	6.151609046588829e-05	0.15	True
+methylation_k split 2	n_pos	1562	1562	equal			True
+methylation_k split 2	n_O	399	399	equal			True
+methylation_k split 2	n_U	7678	7678	equal			True
+methylation_k split 2	proteins	570	570	equal			True
+methylation_k split 2	W_R	0.9506004704717098	0.950600470472	relative	3.0529366190289944e-13	1e-11	True
+methylation_k split 2	delta_O	0.06090289744848676	0.0609028974485	relative	2.1738554524192133e-13	1e-11	True
+methylation_k split 2	delta_U	-0.26157513410282435	-0.261575134103	relative	6.714601642010031e-13	1e-11	True
+methylation_k split 2	c	0.3224780315513111	0.322478031551	relative	9.646687869054755e-13	1e-11	True
+methylation_k split 2	delta_R	-0.24564487106098046	-0.245644871061	relative	7.954542323234783e-14	1e-11	True
+methylation_k split 2	c_star	0.06406781749041776	0.0640678	relative	2.7299856974775996e-07	1e-05	True
+methylation_k split 2	h (3 tiers)	0.14693470243524287	0.146935	relative	2.0251455210818134e-06	1e-05	True
+methylation_k split 2	W_R_lo	0.9136938903078725	0.914519	interval width	0.012637031414201468	0.15	True
+methylation_k split 2	W_R_hi	0.9812619356092276	0.979812	interval width	0.022206601155216787	0.15	True
+methylation_k split 2	delta_O_lo	-0.03559124533210291	-0.0288494	interval width	0.035820600304247815	0.15	True
+methylation_k split 2	delta_O_hi	0.15538188180373586	0.159362	interval width	0.02114706227287055	0.15	True
+methylation_k split 2	delta_U_lo	-0.307893646471158	-0.307685	interval width	0.0022390564056236095	0.15	True
+methylation_k split 2	delta_U_hi	-0.21473946187257514	-0.2145	interval width	0.00256974698261681	0.15	True
+methylation_k split 2	c_lo	0.2136323593883929	0.217106	interval width	0.01655470486115818	0.15	True
+methylation_k split 2	c_hi	0.4208202655720576	0.426934	interval width	0.0291368855822025	0.15	True
+methylation_k split 2	c_star_lo	0.005806626884343228	0.00422903	interval width	0.009767254486226774	0.15	True
+methylation_k split 2	c_star_hi	0.16127797352464707	0.165748	interval width	0.027674931776452878	0.15	True
+methylation_k split 2	delta_R_lo	-0.2869142450021983	-0.286023	interval width	0.010834751661823553	0.15	True
+methylation_k split 2	delta_R_hi	-0.20518814416470715	-0.203765	interval width	0.017300981846229562	0.15	True
+methylation_k split 2	AP share	0.1620500051872601	0.1620500051872601	absolute	0.0	1e-12	True
+methylation_k split 2	AP_base_O	0.4684610573147388	0.4684610573147388	absolute	0.0	1e-12	True
+methylation_k split 2	AP_aug_O	0.6378480688165772	0.6378480688165772	absolute	0.0	1e-12	True
+methylation_k split 2	AP_base_U	0.3812697671323798	0.3812697671323798	absolute	0.0	1e-12	True
+methylation_k split 2	AP_aug_U	0.1727893418491276	0.1727893418491276	absolute	0.0	1e-12	True
+methylation_k split 2	AP_base_target	0.38456765339915094	0.3845676533991509	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 2	AP_aug_target	0.17856060112540267	0.1785606011254026	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 2	dAP_O	0.16938701150183838	0.1693870115018383	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 2	dAP_O_lo	0.06221936873309262	0.0657176280188698	interval width	0.010427146784087817	0.15	True
+methylation_k split 2	dAP_O_hi	0.3953012250807865	0.401212980507399	interval width	0.0176209756193705	0.15	True
+methylation_k split 2	dAP_U	-0.20848042528325222	-0.2084804252832522	absolute	2.7755575615628914e-17	1e-12	True
+methylation_k split 2	dAP_U_lo	-0.24682353830823334	-0.24491607353459	interval width	0.024908026183042553	0.15	True
+methylation_k split 2	dAP_U_hi	-0.17051176665759726	-0.1683357471921539	interval width	0.02841486279012546	0.15	True
+methylation_k split 2	dAP_target	-0.20600705227374827	-0.2060070522737482	absolute	8.326672684688674e-17	1e-12	True
+methylation_k split 2	dAP_target_lo	-0.2436941831308345	-0.2421785429313497	interval width	0.019979644864268738	0.15	True
+methylation_k split 2	dAP_target_hi	-0.16860182716503166	-0.1663193267249922	interval width	0.030088637270261984	0.15	True
+methylation_k split 2	G_AP	-0.37539406377558665	-0.3753940637755866	absolute	5.551115123125783e-17	1e-12	True
+methylation_k split 2	G_AP_lo	-0.5981317766536833	-0.6061327508735677	interval width	0.02434269589678812	0.15	True
+methylation_k split 2	G_AP_hi	-0.2721972807738985	-0.2774520552838894	interval width	0.01598747532331777	0.15	True
+methylation_k mean	W_R	0.9414806244761108	0.9414806244763333	relative	2.363178682074665e-13	1e-10	True
+methylation_k mean	W_R_lo	0.9220091283731391	0.921298	interval width	0.01837588498770344	0.15	True
+methylation_k mean	W_R_hi	0.9602312758503011	0.959997	interval width	0.0060537959715008935	0.15	True
+methylation_k mean	delta_O	0.0728736154020686	0.07287361540196667	relative	1.3987552406470325e-12	1e-10	True
+methylation_k mean	delta_O_lo	0.010539635599667911	0.0139852	interval width	0.028569285547653464	0.15	True
+methylation_k mean	delta_O_hi	0.13169778329242654	0.134589	interval width	0.0239728491770031	0.15	True
+methylation_k mean	delta_U	-0.269392364000622	-0.26939236400066663	relative	1.6567271962400853e-13	1e-10	True
+methylation_k mean	delta_U_lo	-0.2977927770827249	-0.297512	interval width	0.00484959639920708	0.15	True
+methylation_k mean	delta_U_hi	-0.24058084454094664	-0.239615	interval width	0.01668211722449595	0.15	True
+methylation_k mean	c	0.3422659794026906	0.34226597940233333	relative	1.0438366382432801e-12	1e-10	True
+methylation_k mean	c_lo	0.2721703697981723	0.273918	interval width	0.013023550203649458	0.15	True
+methylation_k mean	c_hi	0.40623808848902154	0.408108	interval width	0.013934805208871623	0.15	True
+methylation_k mean	c_star	0.07780193835516004	0.07780193835502917	relative	1.6820601362206415e-12	1e-10	True
+methylation_k mean	c_star_lo	0.04601539293829779	0.0471962	interval width	0.012566215532530761	0.15	True
+methylation_k mean	c_star_hi	0.1395924859555725	0.141163	interval width	0.01671349928301817	0.15	True
+methylation_k mean	delta_R	-0.24876024298789032	-0.248760242988	relative	4.409468069150295e-13	1e-10	True
+methylation_k mean	delta_R_lo	-0.2728385215540462	-0.272547	interval width	0.0059042340059992865	0.15	True
+methylation_k mean	delta_R_hi	-0.22477292158604747	-0.223172	interval width	0.03242372832501198	0.15	True
+methylation_k mean	c_star (calibration summary)	0.07780193835516004	0.0778019	relative	4.929848763079091e-07	1e-05	True
+methylation_k mean	Table 1(C) W_R as displayed	0.941	0.941	equal			True
+methylation_k mean	Table 1(C) Delta_O,R as displayed	+0.0729	+0.0729	equal			True
+methylation_k mean	Table 1(C) Delta_U,R as displayed	−0.2694	−0.2694	equal			True
+methylation_k mean	Table 1(C) c_R as displayed	0.3423	0.3423	equal			True
+methylation_k mean	Table 1(C) c_R* as displayed	0.0778	0.0778	equal			True
+methylation_k mean	Table 1(C) Delta_R as displayed	−0.2488	−0.2488	equal			True
+methylation_k mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+methylation_k mean	h (3 tiers)	0.1280139858567899	0.128014	relative	1.1048174477254439e-07	1e-05	True
+methylation_k mean	Extended Data Table 3 h as displayed	0.128	0.128	equal			True
+methylation_k mean	h_lo	0.08674081965425438	0.076928	interval width	0.052474410189486675	0.15	True
+methylation_k mean	h_hi	0.2683846656024432	0.26393	interval width	0.02382148641427993	0.15	True
+methylation_k mean	dAP_O	0.14016925279099537	0.1401692527909953	absolute	8.326672684688674e-17	1e-12	True
+methylation_k mean	dAP_O_lo	0.06865362642008524	0.0757792063780027	interval width	0.029012646212511633	0.15	True
+methylation_k mean	dAP_O_hi	0.3198013861027801	0.321381758648625	interval width	0.006434674767156145	0.15	True
+methylation_k mean	dAP_U	-0.22433271708676958	-0.2243327170867695	absolute	8.326672684688674e-17	1e-12	True
+methylation_k mean	dAP_U_lo	-0.24883158514733844	-0.2489059831159336	interval width	0.0014846040840217657	0.15	True
+methylation_k mean	dAP_U_hi	-0.19995558734903654	-0.1987929803323163	interval width	0.023199707703413057	0.15	True
+methylation_k mean	dAP_target	-0.22074757657992375	-0.2207475765799237	absolute	5.551115123125783e-17	1e-12	True
+methylation_k mean	dAP_target_lo	-0.24507659883371669	-0.2447134453692291	interval width	0.0073208540221222276	0.15	True
+methylation_k mean	dAP_target_hi	-0.19715893285702157	-0.1951081037806369	interval width	0.04134290805602097	0.15	True
+methylation_k mean	G_AP	-0.3609168293709191	-0.3609168293709191	absolute	0.0	1e-12	True
+methylation_k mean	G_AP_lo	-0.5413345248226252	-0.5439476485408744	interval width	0.010418450837085652	0.15	True
+methylation_k mean	G_AP_hi	-0.291241894431568	-0.2931307316008368	interval width	0.007530740718419559	0.15	True
+methylation_r	input rows	17474	17474	equal			True
+methylation_r	base read back exactly	True	True	equal			True
+methylation_r	aug read back exactly	True	True	equal			True
+methylation_r	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+methylation_r split 0	n_pos	1037	1037	equal			True
+methylation_r split 0	n_O	539	539	equal			True
+methylation_r split 0	n_U	4306	4306	equal			True
+methylation_r split 0	proteins	396	396	equal			True
+methylation_r split 0	W_R	0.8887512899896801	0.88875128999	relative	3.598928710394407e-13	1e-11	True
+methylation_r split 0	delta_O	0.07920664540033595	0.0792066454003	relative	4.5396883087679747e-13	1e-11	True
+methylation_r split 0	delta_U	-0.3021320746857673	-0.302132074686	relative	7.702020588289947e-13	1e-11	True
+methylation_r split 0	c	0.38133872008610326	0.381338720086	relative	2.7075860869007563e-13	1e-11	True
+methylation_r split 0	delta_R	-0.25970863399920185	-0.259708633999	relative	7.771730295174962e-13	1e-11	True
+methylation_r split 0	c_star	0.08912127193790703	0.0891213	relative	3.1487526515877453e-07	1e-05	True
+methylation_r split 0	h (3 tiers)	0.08596473600090704	0.0859647	relative	4.187870955550628e-07	1e-05	True
+methylation_r split 0	W_R_lo	0.8306134325722109	0.828842	interval width	0.01578634001595989	0.15	True
+methylation_r split 0	W_R_hi	0.9416697607012915	0.941055	interval width	0.0054785158697434055	0.15	True
+methylation_r split 0	delta_O_lo	0.021516220592525802	0.0186811	interval width	0.0258450383969447	0.15	True
+methylation_r split 0	delta_O_hi	0.12741637035265316	0.128378	interval width	0.008766242686409867	0.15	True
+methylation_r split 0	delta_U_lo	-0.35759506380194583	-0.360373	interval width	0.022504890738224075	0.15	True
+methylation_r split 0	delta_U_hi	-0.23864688162009157	-0.236936	interval width	0.013860362938920737	0.15	True
+methylation_r split 0	c_lo	0.29552564089667444	0.284714	interval width	0.06430256812405606	0.15	True
+methylation_r split 0	c_hi	0.4526544660006812	0.452851	interval width	0.00116889203042039	0.15	True
+methylation_r split 0	c_star_lo	0.024422740553980502	0.0216261	interval width	0.02290265206981992	0.15	True
+methylation_r split 0	c_star_hi	0.14407643823285732	0.143736	interval width	0.002787965864007056	0.15	True
+methylation_r split 0	delta_R_lo	-0.3005301116049755	-0.302397	interval width	0.02007212629986908	0.15	True
+methylation_r split 0	delta_R_hi	-0.21249478790765383	-0.209388	interval width	0.033403089030672725	0.15	True
+methylation_r split 0	AP share	0.17630057803468208	0.176300578034682	absolute	8.326672684688674e-17	1e-12	True
+methylation_r split 0	AP_base_O	0.49708760487029185	0.4970876048702918	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 0	AP_aug_O	0.7100867997612457	0.7100867997612457	absolute	0.0	1e-12	True
+methylation_r split 0	AP_base_U	0.4339877095318881	0.4339877095318881	absolute	0.0	1e-12	True
+methylation_r split 0	AP_aug_U	0.18281434164526866	0.1828143416452686	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 0	AP_base_target	0.43986510163076814	0.4398651016307681	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 0	AP_aug_target	0.19825319311054587	0.1982531931105458	absolute	8.326672684688674e-17	1e-12	True
+methylation_r split 0	dAP_O	0.2129991948909538	0.2129991948909538	absolute	0.0	1e-12	True
+methylation_r split 0	dAP_O_lo	0.09818570849426606	0.0978369936614036	interval width	0.0014893134359025637	0.15	True
+methylation_r split 0	dAP_O_hi	0.32744022250184524	0.3319816837286956	interval width	0.01939596078623499	0.15	True
+methylation_r split 0	dAP_U	-0.2511733678866194	-0.2511733678866194	absolute	0.0	1e-12	True
+methylation_r split 0	dAP_U_lo	-0.29776841504272256	-0.30026622124827	interval width	0.025599906401299298	0.15	True
+methylation_r split 0	dAP_U_hi	-0.20240209281736454	-0.2026953096053788	interval width	0.003005166017997466	0.15	True
+methylation_r split 0	dAP_target	-0.24161190852022227	-0.2416119085202222	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 0	dAP_target_lo	-0.2840356071518101	-0.2855901036124601	interval width	0.017608731431683174	0.15	True
+methylation_r split 0	dAP_target_hi	-0.19632420795772057	-0.1973102370768704	interval width	0.011169354438843811	0.15	True
+methylation_r split 0	G_AP	-0.45461110341117605	-0.454611103411176	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 0	G_AP_lo	-0.5702039022413931	-0.5678549517472082	interval width	0.009671098367928316	0.15	True
+methylation_r split 0	G_AP_hi	-0.335107233608848	-0.3249714234424498	interval width	0.041731154999034244	0.15	True
+methylation_r split 1	n_pos	893	893	equal			True
+methylation_r split 1	n_O	247	247	equal			True
+methylation_r split 1	n_U	4547	4547	equal			True
+methylation_r split 1	proteins	364	364	equal			True
+methylation_r split 1	W_R	0.9484772632457238	0.948477263246	relative	2.91228371233077e-13	1e-11	True
+methylation_r split 1	delta_O	0.029777259929909206	0.0297772599299	relative	3.0910979671069587e-13	1e-11	True
+methylation_r split 1	delta_U	-0.2327844479125698	-0.232784447913	relative	1.8479914372432983e-12	1e-11	True
+methylation_r split 1	c	0.262561707842479	0.262561707842	relative	1.8243548456150804e-12	1e-11	True
+methylation_r split 1	delta_R	-0.21925655015764856	-0.219256550158	relative	1.6028761658059424e-12	1e-11	True
+methylation_r split 1	c_star	0.031394806268745266	0.0313948	relative	1.9967463611604518e-07	1e-05	True
+methylation_r split 1	h (3 tiers)	0.1544109355630845	0.154411	relative	4.173078051294613e-07	1e-05	True
+methylation_r split 1	W_R_lo	0.9130720363124182	0.917513	interval width	0.07656173929112743	0.15	True
+methylation_r split 1	W_R_hi	0.9753204662507992	0.975518	interval width	0.003405460722366004	0.15	True
+methylation_r split 1	delta_O_lo	-0.07370757669149286	-0.0660852	interval width	0.03985239704605366	0.15	True
+methylation_r split 1	delta_O_hi	0.1292794253476154	0.12518	interval width	0.021433200329256958	0.15	True
+methylation_r split 1	delta_U_lo	-0.283490257804645	-0.284934	interval width	0.014221258819494043	0.15	True
+methylation_r split 1	delta_U_hi	-0.18296742233017074	-0.183414	interval width	0.00439891321738821	0.15	True
+methylation_r split 1	c_lo	0.1412773554458928	0.146811	interval width	0.024755270133882134	0.15	True
+methylation_r split 1	c_hi	0.3717059289724317	0.370345	interval width	0.00608824148644828	0.15	True
+methylation_r split 1	c_star_lo	0.001991264385547452	0.00189871	interval width	0.0007131895875359009	0.15	True
+methylation_r split 1	c_star_hi	0.13464513124230948	0.131674	interval width	0.022894429612212507	0.15	True
+methylation_r split 1	delta_R_lo	-0.2636765065830497	-0.265835	interval width	0.02367911510981495	0.15	True
+methylation_r split 1	delta_R_hi	-0.17485854816410823	-0.174679	interval width	0.001969680153892543	0.15	True
+methylation_r split 1	AP share	0.15702479338842976	0.1570247933884297	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 1	AP_base_O	0.41829446320902547	0.4182944632090254	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 1	AP_aug_O	0.5891521793566541	0.5891521793566541	absolute	0.0	1e-12	True
+methylation_r split 1	AP_base_U	0.4376891546423221	0.4376891546423221	absolute	0.0	1e-12	True
+methylation_r split 1	AP_aug_U	0.173330976169741	0.173330976169741	absolute	0.0	1e-12	True
+methylation_r split 1	AP_base_target	0.4353960218701995	0.4353960218701995	absolute	0.0	1e-12	True
+methylation_r split 1	AP_aug_target	0.178975988818672	0.178975988818672	absolute	0.0	1e-12	True
+methylation_r split 1	dAP_O	0.17085771614762862	0.1708577161476286	absolute	2.7755575615628914e-17	1e-12	True
+methylation_r split 1	dAP_O_lo	0.028400660149682178	0.0333077629472462	interval width	0.01440092124938562	0.15	True
+methylation_r split 1	dAP_O_hi	0.37752288453163224	0.3740569909019074	interval width	0.010171390997798487	0.15	True
+methylation_r split 1	dAP_U	-0.26435817847258114	-0.2643581784725811	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 1	dAP_U_lo	-0.3265561379457639	-0.3267097221376822	interval width	0.0011992939690185609	0.15	True
+methylation_r split 1	dAP_U_hi	-0.1966219784929778	-0.1986475489876044	interval width	0.01581708669157754	0.15	True
+methylation_r split 1	dAP_target	-0.2564200330515275	-0.2564200330515275	absolute	0.0	1e-12	True
+methylation_r split 1	dAP_target_lo	-0.3152730121376493	-0.3171147467256099	interval width	0.015051770740725287	0.15	True
+methylation_r split 1	dAP_target_hi	-0.19062112264224892	-0.1947547520322638	interval width	0.03378252344955084	0.15	True
+methylation_r split 1	G_AP	-0.4272777491991561	-0.4272777491991561	absolute	0.0	1e-12	True
+methylation_r split 1	G_AP_lo	-0.6291483944326484	-0.6272812286957689	interval width	0.0053222812750975635	0.15	True
+methylation_r split 1	G_AP_hi	-0.27449893347078713	-0.2764606612793505	interval width	0.005591826679405635	0.15	True
+methylation_r split 2	n_pos	962	962	equal			True
+methylation_r split 2	n_O	360	360	equal			True
+methylation_r split 2	n_U	4583	4583	equal			True
+methylation_r split 2	proteins	385	385	equal			True
+methylation_r split 2	W_R	0.9271697349787579	0.927169734979	relative	2.611599931874728e-13	1e-11	True
+methylation_r split 2	delta_O	0.07749624624624629	0.0774962462462	relative	5.974005499542393e-13	1e-11	True
+methylation_r split 2	delta_U	-0.21365035204223515	-0.213650352042	relative	1.1006077657638618e-12	1e-11	True
+methylation_r split 2	c	0.29114659828848144	0.291146598288	relative	1.6536281634740387e-12	1e-11	True
+methylation_r split 2	delta_R	-0.19244606812885193	-0.192446068129	relative	7.694415237942004e-13	1e-11	True
+methylation_r split 2	c_star	0.08358366685472297	0.0835837	relative	3.965519236768393e-07	1e-05	True
+methylation_r split 2	h (3 tiers)	0.1110760772944317	0.111076	relative	6.958697801716488e-07	1e-05	True
+methylation_r split 2	W_R_lo	0.8625261073848846	0.860264	interval width	0.019607074375797662	0.15	True
+methylation_r split 2	W_R_hi	0.9761240529094332	0.975636	interval width	0.004230254389567766	0.15	True
+methylation_r split 2	delta_O_lo	0.00811981613794771	0.00710068	interval width	0.008371599916506383	0.15	True
+methylation_r split 2	delta_O_hi	0.12773491869437614	0.128838	interval width	0.009061159762871938	0.15	True
+methylation_r split 2	delta_U_lo	-0.2653970490443757	-0.268335	interval width	0.026806366441521078	0.15	True
+methylation_r split 2	delta_U_hi	-0.16233707281003845	-0.158736	interval width	0.03285680352958023	0.15	True
+methylation_r split 2	c_lo	0.20285156857236591	0.205787	interval width	0.020575405858636427	0.15	True
+methylation_r split 2	c_hi	0.347402566577802	0.348454	interval width	0.007369843216707363	0.15	True
+methylation_r split 2	c_star_lo	0.013574143036511846	0.0163347	interval width	0.02289468961552274	0.15	True
+methylation_r split 2	c_star_hi	0.13594841057986276	0.136911	interval width	0.007983238995866055	0.15	True
+methylation_r split 2	delta_R_lo	-0.23744880576186345	-0.238036	interval width	0.0062142217133360645	0.15	True
+methylation_r split 2	delta_R_hi	-0.14705273420822368	-0.143544	interval width	0.037132606021924336	0.15	True
+methylation_r split 2	AP share	0.16291278577476714	0.1629127857747671	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 2	AP_base_O	0.5001541139287452	0.5001541139287452	absolute	0.0	1e-12	True
+methylation_r split 2	AP_aug_O	0.7287829628758987	0.7287829628758987	absolute	0.0	1e-12	True
+methylation_r split 2	AP_base_U	0.38590544231263374	0.3859054423126337	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 2	AP_aug_U	0.20389524963529798	0.2038952496352979	absolute	8.326672684688674e-17	1e-12	True
+methylation_r split 2	AP_base_target	0.39211642711281947	0.3921164271128194	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 2	AP_aug_target	0.21447783130605433	0.2144778313060543	absolute	2.7755575615628914e-17	1e-12	True
+methylation_r split 2	dAP_O	0.22862884894715352	0.2286288489471535	absolute	2.7755575615628914e-17	1e-12	True
+methylation_r split 2	dAP_O_lo	0.13815529092011963	0.1319312040125032	interval width	0.031265426950571294	0.15	True
+methylation_r split 2	dAP_O_hi	0.33232916421142744	0.3310037104412924	interval width	0.006658145787746813	0.15	True
+methylation_r split 2	dAP_U	-0.18201019267733576	-0.1820101926773357	absolute	5.551115123125783e-17	1e-12	True
+methylation_r split 2	dAP_U_lo	-0.22808374969163592	-0.223437349240941	interval width	0.052914121529786154	0.15	True
+methylation_r split 2	dAP_U_hi	-0.13892393859496965	-0.1356271330573577	interval width	0.037544669412034784	0.15	True
+methylation_r split 2	dAP_target	-0.17763859580676514	-0.1776385958067651	absolute	2.7755575615628914e-17	1e-12	True
+methylation_r split 2	dAP_target_lo	-0.2236787018518278	-0.2206478658903861	interval width	0.03357948195434253	0.15	True
+methylation_r split 2	dAP_target_hi	-0.13323465323094852	-0.1303892977098915	interval width	0.031524492116549244	0.15	True
+methylation_r split 2	G_AP	-0.4062674447539186	-0.4062674447539186	absolute	0.0	1e-12	True
+methylation_r split 2	G_AP_lo	-0.5024158798124134	-0.5013859039165723	interval width	0.005628510231648296	0.15	True
+methylation_r split 2	G_AP_hi	-0.32526664450595033	-0.3183932729269937	interval width	0.03756092003151787	0.15	True
+methylation_r mean	W_R	0.9214660960713873	0.9214660960716667	relative	3.032592696458995e-13	1e-10	True
+methylation_r mean	W_R_lo	0.890969738030331	0.888546	interval width	0.03999699710107631	0.15	True
+methylation_r mean	W_R_hi	0.9474722285970724	0.949144	interval width	0.027587897338651822	0.15	True
+methylation_r mean	delta_O	0.06216005052549715	0.062160050525466665	relative	4.903882905850584e-13	1e-10	True
+methylation_r mean	delta_O_lo	0.01698383785156603	0.0179993	interval width	0.012180668641483568	0.15	True
+methylation_r mean	delta_O_hi	0.10324463689943345	0.101366	interval width	0.022534619931380843	0.15	True
+methylation_r mean	delta_U	-0.24952229154685743	-0.249522291547	relative	5.714134438791385e-13	1e-10	True
+methylation_r mean	delta_U_lo	-0.28067762404367536	-0.280338	interval width	0.005181698177919528	0.15	True
+methylation_r mean	delta_U_hi	-0.21825191553454804	-0.214795	interval width	0.05274271141919082	0.15	True
+methylation_r mean	c	0.31168234207235457	0.311682342072	relative	1.137535481019137e-12	1e-10	True
+methylation_r mean	c_lo	0.2559938072402049	0.2563	interval width	0.0029947259476849363	0.15	True
+methylation_r mean	c_hi	0.36233603385032737	0.358544	interval width	0.03708808194444067	0.15	True
+methylation_r mean	c_star	0.06803324835379176	0.06803324835373738	relative	7.994186921083143e-13	1e-10	True
+methylation_r mean	c_star_lo	0.038027493677567255	0.0376251	interval width	0.005480716775251031	0.15	True
+methylation_r mean	c_star_hi	0.1124671524194296	0.111045	interval width	0.01937012198912826	0.15	True
+methylation_r mean	delta_R	-0.22380375076190076	-0.22380375076200001	relative	4.4348648341930054e-13	1e-10	True
+methylation_r mean	delta_R_lo	-0.2500640836207004	-0.249354	interval width	0.013044854699275828	0.15	True
+methylation_r mean	delta_R_hi	-0.19680182316540495	-0.19492	interval width	0.034570730892547766	0.15	True
+methylation_r mean	c_star (calibration summary)	0.06803324835379176	0.0680332	relative	7.107381655172451e-07	1e-05	True
+methylation_r mean	Table 1(C) W_R as displayed	0.921	0.921	equal			True
+methylation_r mean	Table 1(C) Delta_O,R as displayed	+0.0622	+0.0622	equal			True
+methylation_r mean	Table 1(C) Delta_U,R as displayed	−0.2495	−0.2495	equal			True
+methylation_r mean	Table 1(C) c_R as displayed	0.3117	0.3117	equal			True
+methylation_r mean	Table 1(C) c_R* as displayed	0.0680	0.0680	equal			True
+methylation_r mean	Table 1(C) Delta_R as displayed	−0.2238	−0.2238	equal			True
+methylation_r mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+methylation_r mean	h (3 tiers)	0.11715058295280774	0.117151	relative	3.5599115011100183e-06	1e-05	True
+methylation_r mean	Extended Data Table 3 h as displayed	0.117	0.117	equal			True
+methylation_r mean	h_lo	0.0719393806847336	0.0663983	interval width	0.03491902876435076	0.15	True
+methylation_r mean	h_hi	0.22775901981838337	0.225082	interval width	0.016870162583701814	0.15	True
+methylation_r mean	dAP_O	0.20416191999524533	0.2041619199952453	absolute	2.7755575615628914e-17	1e-12	True
+methylation_r mean	dAP_O_lo	0.13629138608360544	0.1339492674171967	interval width	0.014806408093300581	0.15	True
+methylation_r mean	dAP_O_hi	0.2945621610173137	0.2921320387990331	interval width	0.01536274903424557	0.15	True
+methylation_r mean	dAP_U	-0.23251391301217875	-0.2325139130121787	absolute	5.551115123125783e-17	1e-12	True
+methylation_r mean	dAP_U_lo	-0.2616084187789618	-0.2612642416647788	interval width	0.005711418134119475	0.15	True
+methylation_r mean	dAP_U_hi	-0.20184771274453092	-0.2010030059960198	interval width	0.014017414995508183	0.15	True
+methylation_r mean	dAP_target	-0.22522351245950498	-0.2252235124595049	absolute	8.326672684688674e-17	1e-12	True
+methylation_r mean	dAP_target_lo	-0.25319086936785573	-0.2529458869413369	interval width	0.004203475906303074	0.15	True
+methylation_r mean	dAP_target_hi	-0.19584743170841862	-0.1946649708662677	interval width	0.02028898860525545	0.15	True
+methylation_r mean	G_AP	-0.4293854324547503	-0.4293854324547503	absolute	0.0	1e-12	True
+methylation_r mean	G_AP_lo	-0.5173783252073728	-0.5154154889427809	interval width	0.012423524145914966	0.15	True
+methylation_r mean	G_AP_hi	-0.35751014179978824	-0.3574219726475406	interval width	0.0005580555095873034	0.15	True
+glycosylation_n	input rows	14200	14200	equal			True
+glycosylation_n	base read back exactly	True	True	equal			True
+glycosylation_n	aug read back exactly	True	True	equal			True
+glycosylation_n	splits	['0', '1', '2']	['0', '1', '2']	equal			True
+glycosylation_n split 0	n_pos	809	809	equal			True
+glycosylation_n split 0	n_O	243	243	equal			True
+glycosylation_n split 0	n_U	3845	3845	equal			True
+glycosylation_n split 0	proteins	313	313	equal			True
+glycosylation_n split 0	W_R	0.9405577299412916	0.940557729941	relative	3.1008791835385143e-13	1e-11	True
+glycosylation_n split 0	delta_O	0.02674642779024039	0.0267464277902	relative	1.5101568602534472e-12	1e-11	True
+glycosylation_n split 0	delta_U	-0.03377815569639986	-0.0337781556964	relative	4.108509633429608e-15	1e-11	True
+glycosylation_n split 0	c	0.06052458348664025	0.0605245834866	relative	6.649460818110743e-13	1e-11	True
+glycosylation_n split 0	delta_R	-0.030180437059596145	-0.0301804370596	relative	1.277170226530693e-13	1e-11	True
+glycosylation_n split 0	c_star	0.02843677420195129	0.0284368	relative	9.072064617385757e-07	1e-05	True
+glycosylation_n split 0	h (3 tiers)	0.01069368778199975	0.0106937	relative	1.142541893864526e-06	1e-05	True
+glycosylation_n split 0	W_R_lo	0.8931963771465604	0.893659	interval width	0.005269533140144489	0.15	True
+glycosylation_n split 0	W_R_hi	0.9799826562060203	0.981451	interval width	0.016725257358069564	0.15	True
+glycosylation_n split 0	delta_O_lo	0.010518457206272059	0.0102468	interval width	0.007485195501894553	0.15	True
+glycosylation_n split 0	delta_O_hi	0.04573101424186147	0.0465394	interval width	0.02227412084387817	0.15	True
+glycosylation_n split 0	delta_U_lo	-0.04990023626341686	-0.0486741	interval width	0.04313553689743117	0.15	True
+glycosylation_n split 0	delta_U_hi	-0.02030942418935146	-0.0202489	interval width	0.0021292440985977547	0.15	True
+glycosylation_n split 0	c_lo	0.03806479317787674	0.0372386	interval width	0.01831122193013539	0.15	True
+glycosylation_n split 0	c_hi	0.08095451820438122	0.0823581	interval width	0.031108097288728376	0.15	True
+glycosylation_n split 0	c_star_lo	0.011496094997501134	0.0107962	interval width	0.018786555330709977	0.15	True
+glycosylation_n split 0	c_star_hi	0.04750933012427838	0.0480513	interval width	0.014547535121946164	0.15	True
+glycosylation_n split 0	delta_R_lo	-0.043262908297354075	-0.0422119	interval width	0.04418173208485172	0.15	True
+glycosylation_n split 0	delta_R_hi	-0.018455454651390393	-0.0184236	interval width	0.0013390890223510849	0.15	True
+glycosylation_n split 0	AP share	0.16520318562385133	0.1652031856238513	absolute	2.7755575615628914e-17	1e-12	True
+glycosylation_n split 0	AP_base_O	0.7584862740756269	0.7584862740756269	absolute	0.0	1e-12	True
+glycosylation_n split 0	AP_aug_O	0.9279457799704987	0.9279457799704988	absolute	1.1102230246251565e-16	1e-12	True
+glycosylation_n split 0	AP_base_U	0.7318635218792212	0.7318635218792212	absolute	0.0	1e-12	True
+glycosylation_n split 0	AP_aug_U	0.6465708973983029	0.6465708973983029	absolute	0.0	1e-12	True
+glycosylation_n split 0	AP_base_target	0.732664146480442	0.732664146480442	absolute	0.0	1e-12	True
+glycosylation_n split 0	AP_aug_target	0.6582172422539557	0.6582172422539557	absolute	0.0	1e-12	True
+glycosylation_n split 0	dAP_O	0.1694595058948718	0.1694595058948718	absolute	0.0	1e-12	True
+glycosylation_n split 0	dAP_O_lo	0.08340789019149199	0.0842341646224249	interval width	0.005223935691767638	0.15	True
+glycosylation_n split 0	dAP_O_hi	0.2396065771583684	0.2424050303616483	interval width	0.017692595853232	0.15	True
+glycosylation_n split 0	dAP_U	-0.08529262448091834	-0.0852926244809183	absolute	4.163336342344337e-17	1e-12	True
+glycosylation_n split 0	dAP_U_lo	-0.14182380144776954	-0.1389455131801324	interval width	0.026547181762183507	0.15	True
+glycosylation_n split 0	dAP_U_hi	-0.02982628839082115	-0.0305239001659304	interval width	0.00643425010673723	0.15	True
+glycosylation_n split 0	dAP_target	-0.07444690422648625	-0.0744469042264862	absolute	5.551115123125783e-17	1e-12	True
+glycosylation_n split 0	dAP_target_lo	-0.12615389820732628	-0.1239641725861497	interval width	0.02184925607351043	0.15	True
+glycosylation_n split 0	dAP_target_hi	-0.023164494502506246	-0.0237444848398304	interval width	0.0057871896267752505	0.15	True
+glycosylation_n split 0	G_AP	-0.24390641012135805	-0.243906410121358	absolute	5.551115123125783e-17	1e-12	True
+glycosylation_n split 0	G_AP_lo	-0.3205241439832485	-0.3176029938433216	interval width	0.016667276435574748	0.15	True
+glycosylation_n split 0	G_AP_hi	-0.14496344445947482	-0.1423403976286203	interval width	0.014966381233113842	0.15	True
+glycosylation_n split 1	n_pos	883	883	equal			True
+glycosylation_n split 1	n_O	787	787	equal			True
+glycosylation_n split 1	n_U	3386	3386	equal			True
+glycosylation_n split 1	proteins	305	305	equal			True
+glycosylation_n split 1	W_R	0.8114066618739516	0.811406661874	relative	5.965655219278142e-14	1e-11	True
+glycosylation_n split 1	delta_O	0.008452759378404173	0.0084527593784	relative	4.937730386441255e-13	1e-11	True
+glycosylation_n split 1	delta_U	-0.11863017327360215	-0.118630173274	relative	3.3536865865947507e-12	1e-11	True
+glycosylation_n split 1	c	0.12708293265200632	0.127082932652	relative	4.979638971420762e-14	1e-11	True
+glycosylation_n split 1	delta_R	-0.09466317878591247	-0.0946631787859	relative	1.317949745533319e-13	1e-11	True
+glycosylation_n split 1	c_star	0.010417414319574901	0.0104174	relative	1.3745824198777066e-06	1e-05	True
+glycosylation_n split 1	h (3 tiers)	0.005959872048624915	0.00595987	relative	3.4373651013748856e-07	1e-05	True
+glycosylation_n split 1	W_R_lo	0.7084895552923441	0.710841	interval width	0.011804856132774759	0.15	True
+glycosylation_n split 1	W_R_hi	0.9080208206588307	0.910034	interval width	0.010106677148139193	0.15	True
+glycosylation_n split 1	delta_O_lo	0.0011883969268325994	0.00131379	interval width	0.00777351373969445	0.15	True
+glycosylation_n split 1	delta_O_hi	0.01680010109836089	0.0174446	interval width	0.0399545281135362	0.15	True
+glycosylation_n split 1	delta_U_lo	-0.15097548984037923	-0.150387	interval width	0.009458012615924709	0.15	True
+glycosylation_n split 1	delta_U_hi	-0.08907214036335886	-0.0881657	interval width	0.014568007472663949	0.15	True
+glycosylation_n split 1	c_lo	0.09921617409444895	0.0980158	interval width	0.020165813713334067	0.15	True
+glycosylation_n split 1	c_hi	0.1575070162584381	0.157541	interval width	0.000570913521699762	0.15	True
+glycosylation_n split 1	c_star_lo	0.0018283287947515746	0.00197999	interval width	0.008255104164936685	0.15	True
+glycosylation_n split 1	c_star_hi	0.019593461775842373	0.0203518	interval width	0.04127727339644963	0.15	True
+glycosylation_n split 1	delta_R_lo	-0.11378573877341909	-0.113176	interval width	0.015782766465607077	0.15	True
+glycosylation_n split 1	delta_R_hi	-0.07503011087559565	-0.0745428	interval width	0.012613784920628953	0.15	True
+glycosylation_n split 1	AP share	0.17464398734177214	0.1746439873417721	absolute	2.7755575615628914e-17	1e-12	True
+glycosylation_n split 1	AP_base_O	0.8710931213198971	0.8710931213198971	absolute	0.0	1e-12	True
+glycosylation_n split 1	AP_aug_O	0.9357889555451069	0.9357889555451068	absolute	1.1102230246251565e-16	1e-12	True
+glycosylation_n split 1	AP_base_U	0.7402108353729311	0.7402108353729311	absolute	0.0	1e-12	True
+glycosylation_n split 1	AP_aug_U	0.4740504137307529	0.4740504137307529	absolute	0.0	1e-12	True
+glycosylation_n split 1	AP_base_target	0.761471747336518	0.761471747336518	absolute	0.0	1e-12	True
+glycosylation_n split 1	AP_aug_target	0.5213535666293346	0.5213535666293346	absolute	0.0	1e-12	True
+glycosylation_n split 1	dAP_O	0.06469583422520975	0.0646958342252097	absolute	4.163336342344337e-17	1e-12	True
+glycosylation_n split 1	dAP_O_lo	0.024796161539937748	0.0229121099977911	interval width	0.02102134725052759	0.15	True
+glycosylation_n split 1	dAP_O_hi	0.11065347815232102	0.1125377424414663	interval width	0.021023720979926636	0.15	True
+glycosylation_n split 1	dAP_U	-0.2661604216421782	-0.2661604216421782	absolute	0.0	1e-12	True
+glycosylation_n split 1	dAP_U_lo	-0.32693938224567254	-0.3210218552806185	interval width	0.050498960521902274	0.15	True
+glycosylation_n split 1	dAP_U_hi	-0.20273497634531615	-0.2038406914725534	interval width	0.009435945943055687	0.15	True
+glycosylation_n split 1	dAP_target	-0.24011818070718338	-0.2401181807071833	absolute	8.326672684688674e-17	1e-12	True
+glycosylation_n split 1	dAP_target_lo	-0.2902571743464087	-0.2843097311962838	interval width	0.06027631357102099	0.15	True
+glycosylation_n split 1	dAP_target_hi	-0.18737167708418698	-0.1856400747794677	interval width	0.017549491582339823	0.15	True
+glycosylation_n split 1	G_AP	-0.30481401493239313	-0.3048140149323931	absolute	5.551115123125783e-17	1e-12	True
+glycosylation_n split 1	G_AP_lo	-0.35877100095105835	-0.3541894774291265	interval width	0.04184084587660038	0.15	True
+glycosylation_n split 1	G_AP_hi	-0.2507147132263159	-0.2446906509607521	interval width	0.055014856869755296	0.15	True
+glycosylation_n split 2	n_pos	707	707	equal			True
+glycosylation_n split 2	n_O	609	609	equal			True
+glycosylation_n split 2	n_U	2931	2931	equal			True
+glycosylation_n split 2	proteins	266	266	equal			True
+glycosylation_n split 2	W_R	0.8279661016949152	0.827966101695	relative	1.0231097215874219e-13	1e-11	True
+glycosylation_n split 2	delta_O	0.012114371183775674	0.0121143711838	relative	2.0080305394763584e-12	1e-11	True
+glycosylation_n split 2	delta_U	-0.09296878657013241	-0.0929687865701	relative	3.4855391499396545e-13	1e-11	True
+glycosylation_n split 2	c	0.10508315775390809	0.105083157754	relative	8.74665270968758e-13	1e-11	True
+glycosylation_n split 2	delta_R	-0.07489092129551941	-0.0748909212955	relative	2.5924404196505756e-13	1e-11	True
+glycosylation_n split 2	c_star	0.01463148208480583	0.0146315	relative	1.2244263520605056e-06	1e-05	True
+glycosylation_n split 2	h (3 tiers)	0.009325987137770775	0.00932599	relative	3.069088884359845e-07	1e-05	True
+glycosylation_n split 2	W_R_lo	0.7214678449328101	0.716884	interval width	0.02161028943308865	0.15	True
+glycosylation_n split 2	W_R_hi	0.9268763556147095	0.928998	interval width	0.010002377897218003	0.15	True
+glycosylation_n split 2	delta_O_lo	0.004419591944595705	0.00466558	interval width	0.013795976505561552	0.15	True
+glycosylation_n split 2	delta_O_hi	0.021609813293892253	0.022496	interval width	0.04970083184286998	0.15	True
+glycosylation_n split 2	delta_U_lo	-0.128955631139461	-0.126967	interval width	0.029945385679882076	0.15	True
+glycosylation_n split 2	delta_U_hi	-0.06197915605073969	-0.0605584	interval width	0.021394157544951897	0.15	True
+glycosylation_n split 2	c_lo	0.07464896638544544	0.0754973	interval width	0.014046258501094722	0.15	True
+glycosylation_n split 2	c_hi	0.13754135959378264	0.135893	interval width	0.027292664772204347	0.15	True
+glycosylation_n split 2	c_star_lo	0.005200463846875069	0.00546629	interval width	0.0126862920454529	0.15	True
+glycosylation_n split 2	c_star_hi	0.025392547437318877	0.0264201	interval width	0.049038936722301175	0.15	True
+glycosylation_n split 2	delta_R_lo	-0.09577244411247351	-0.096068	interval width	0.0068756473058953224	0.15	True
+glycosylation_n split 2	delta_R_hi	-0.052591298301969826	-0.0530821	interval width	0.01141773693304489	0.15	True
+glycosylation_n split 2	AP share	0.16647044972922062	0.1664704497292206	absolute	2.7755575615628914e-17	1e-12	True
+glycosylation_n split 2	AP_base_O	0.8507926359876431	0.8507926359876431	absolute	0.0	1e-12	True
+glycosylation_n split 2	AP_aug_O	0.9419220479281819	0.941922047928182	absolute	1.1102230246251565e-16	1e-12	True
+glycosylation_n split 2	AP_base_U	0.7307025157307898	0.7307025157307898	absolute	0.0	1e-12	True
+glycosylation_n split 2	AP_aug_U	0.5693844072456212	0.5693844072456212	absolute	0.0	1e-12	True
+glycosylation_n split 2	AP_base_target	0.7482330486440311	0.7482330486440311	absolute	0.0	1e-12	True
+glycosylation_n split 2	AP_aug_target	0.6077980533362916	0.6077980533362916	absolute	0.0	1e-12	True
+glycosylation_n split 2	dAP_O	0.09112941194053881	0.0911294119405388	absolute	1.3877787807814457e-17	1e-12	True
+glycosylation_n split 2	dAP_O_lo	0.034251795487783024	0.0351635462766439	interval width	0.007893238791170471	0.15	True
+glycosylation_n split 2	dAP_O_hi	0.1459506608214424	0.1506738979817991	interval width	0.040890163441047636	0.15	True
+glycosylation_n split 2	dAP_U	-0.1613181084851686	-0.1613181084851686	absolute	0.0	1e-12	True
+glycosylation_n split 2	dAP_U_lo	-0.22319361815457114	-0.2241764460966155	interval width	0.007641517850002715	0.15	True
+glycosylation_n split 2	dAP_U_hi	-0.0965559934995811	-0.0955595978033145	interval width	0.007747007561516403	0.15	True
+glycosylation_n split 2	dAP_target	-0.1404349953077395	-0.1404349953077395	absolute	0.0	1e-12	True
+glycosylation_n split 2	dAP_target_lo	-0.19283193399836518	-0.1932207411821018	interval width	0.0035725053606580686	0.15	True
+glycosylation_n split 2	dAP_target_hi	-0.08594887881148261	-0.0843875430522022	interval width	0.01434613505905483	0.15	True
+glycosylation_n split 2	G_AP	-0.23156440724827831	-0.2315644072482783	absolute	2.7755575615628914e-17	1e-12	True
+glycosylation_n split 2	G_AP_lo	-0.28504531732906074	-0.2840677542685565	interval width	0.008104072512629162	0.15	True
+glycosylation_n split 2	G_AP_hi	-0.1637259459860011	-0.1634416050107827	interval width	0.0023572084242760123	0.15	True
+glycosylation_n mean	W_R	0.8599768311700529	0.85997683117	relative	6.145120898229262e-14	1e-10	True
+glycosylation_n mean	W_R_lo	0.8104692615025884	0.809412	interval width	0.010542253336274893	0.15	True
+glycosylation_n mean	W_R_hi	0.9107385775237988	0.9097	interval width	0.010355950101695904	0.15	True
+glycosylation_n mean	delta_O	0.015771186117473412	0.015771186117466668	relative	4.276536225216531e-13	1e-10	True
+glycosylation_n mean	delta_O_lo	0.009168360811867676	0.00922921	interval width	0.004201366420817784	0.15	True
+glycosylation_n mean	delta_O_hi	0.022915705557714373	0.0237124	interval width	0.05500821588929157	0.15	True
+glycosylation_n mean	delta_U	-0.08179237184671147	-0.08179237184683334	relative	1.4900501082968049e-12	1e-10	True
+glycosylation_n mean	delta_U_lo	-0.09790182449461847	-0.0981359	interval width	0.007234310022515816	0.15	True
+glycosylation_n mean	delta_U_hi	-0.06578152461388197	-0.0657796	interval width	5.9481890141128696e-05	0.15	True
+glycosylation_n mean	c	0.09756355796418488	0.0975635579642	relative	1.5504548036335846e-13	1e-10	True
+glycosylation_n mean	c_lo	0.08099878113503921	0.0813972	interval width	0.01211338322451248	0.15	True
+glycosylation_n mean	c_hi	0.1141144482982131	0.114288	interval width	0.005276603238197319	0.15	True
+glycosylation_n mean	c_star	0.01782855686877734	0.017828556868773337	relative	2.2456903337852387e-13	1e-10	True
+glycosylation_n mean	c_star_lo	0.010938635647701804	0.0106858	interval width	0.016356615001054717	0.15	True
+glycosylation_n mean	c_star_hi	0.02519704777106188	0.0261435	interval width	0.0612285287551265	0.15	True
+glycosylation_n mean	delta_R	-0.06657817904700934	-0.06657817904699999	relative	1.4049091033060354e-13	1e-10	True
+glycosylation_n mean	delta_R_lo	-0.0766259358692301	-0.0765974	interval width	0.0013388887224336568	0.15	True
+glycosylation_n mean	delta_R_hi	-0.055502773700333914	-0.0552843	interval width	0.010250676829457598	0.15	True
+glycosylation_n mean	c_star (calibration summary)	0.01782855686877734	0.0178286	relative	2.4192153427298125e-06	1e-05	True
+glycosylation_n mean	Table 1(C) W_R as displayed	0.860	0.860	equal			True
+glycosylation_n mean	Table 1(C) Delta_O,R as displayed	+0.0158	+0.0158	equal			True
+glycosylation_n mean	Table 1(C) Delta_U,R as displayed	−0.0818	−0.0818	equal			True
+glycosylation_n mean	Table 1(C) c_R as displayed	0.0976	0.0976	equal			True
+glycosylation_n mean	Table 1(C) c_R* as displayed	0.0178	0.0178	equal			True
+glycosylation_n mean	Table 1(C) Delta_R as displayed	−0.0666	−0.0666	equal			True
+glycosylation_n mean	Table 1(C) sign persists as displayed	0/3	0/3	equal			True
+glycosylation_n mean	h (3 tiers)	0.008659848989465146	0.00865985	relative	1.1669195814160845e-07	1e-05	True
+glycosylation_n mean	Extended Data Table 3 h as displayed	0.009	0.009	equal			True
+glycosylation_n mean	h_lo	0.005822323413456503	0.00580432	interval width	0.0005189443173545128	0.15	True
+glycosylation_n mean	h_hi	0.04033869406925635	0.0404967	interval width	0.004554485185036156	0.15	True
+glycosylation_n mean	dAP_O	0.10842825068687345	0.1084282506868734	absolute	5.551115123125783e-17	1e-12	True
+glycosylation_n mean	dAP_O_lo	0.07074043459239783	0.0702793745108878	interval width	0.006440441824088825	0.15	True
+glycosylation_n mean	dAP_O_hi	0.1415107811326928	0.1418676434687032	interval width	0.004984927575503839	0.15	True
+glycosylation_n mean	dAP_U	-0.17092371820275506	-0.170923718202755	absolute	5.551115123125783e-17	1e-12	True
+glycosylation_n mean	dAP_U_lo	-0.2041999004360215	-0.2061375745168692	interval width	0.028044941004189115	0.15	True
+glycosylation_n mean	dAP_U_hi	-0.13610116324871357	-0.1370458235105724	interval width	0.013672547707941761	0.15	True
+glycosylation_n mean	dAP_target	-0.15166669341380304	-0.151666693413803	absolute	2.7755575615628914e-17	1e-12	True
+glycosylation_n mean	dAP_target_lo	-0.18054482070282507	-0.181297600241609	interval width	0.012713521849168768	0.15	True
+glycosylation_n mean	dAP_target_hi	-0.12120490306112437	-0.1220866634363082	interval width	0.014891849762202796	0.15	True
+glycosylation_n mean	G_AP	-0.2600949441006765	-0.2600949441006765	absolute	0.0	1e-12	True
+glycosylation_n mean	G_AP_lo	-0.29447582773932834	-0.2974173396153998	interval width	0.035364136000576335	0.15	True
+glycosylation_n mean	G_AP_hi	-0.21589793886339728	-0.2142395157312391	interval width	0.019938284685925785	0.15	True

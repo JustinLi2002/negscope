@@ -1,0 +1,3 @@
+VEP (Table 4, Supplementary Tables 1 and 5): 800 checks, 0 failed (negscope 0.1.0)
+  equal        143 checks, 0 failed
+  absolute     657 checks, 0 failed, largest 2.22e-16 (tolerance at most 1e-12)
