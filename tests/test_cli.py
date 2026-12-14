@@ -180,7 +180,7 @@ def test_report_to_stdout(tmp_path, capsys):
 
 def test_selftest_command(capsys):
     assert main(["selftest"]) == 0
-    assert "7 groups of checks passed" in capsys.readouterr().out
+    assert "8 groups of checks passed" in capsys.readouterr().out
 
 
 def test_selftest_prints_on_a_legacy_console(tmp_path):

@@ -23,7 +23,8 @@ def _sorted_groups(values):
 
 def compare(table=None, *, label, score_a, score_b, eligible, weight=None, tier=None,
             cluster=None, endpoints=None, by=None, target_counts=None, target_w=None,
-            bootstrap=0, seed=1, ap_share=None, name_a=None, name_b=None, source=None):
+            bootstrap=0, seed=1, ap_share=None, name_a=None, name_b=None, source=None,
+            max_fpr=None, trim=None):
     """Compare model A with model B; Delta = AUROC(A) - AUROC(B).
 
     Each column argument is a column name of `table` (any mapping or data frame
@@ -36,6 +37,8 @@ def compare(table=None, *, label, score_a, score_b, eligible, weight=None, tier=
 
     ap_share: None for no average precision, "rows" for the positive share of the
     scored rows, or a number in (0, 1).
+    max_fpr: a cutoff or list for raw partial areas. trim: common caps such as
+    [0.01, 0.05], or region-specific pairs such as [(0.01, 0.03)].
     """
     def col(x, what):
         if x is None:
@@ -61,6 +64,11 @@ def compare(table=None, *, label, score_a, score_b, eligible, weight=None, tier=
             if len(arr) != n:
                 raise InputError(f"{key} has {len(arr)} entries for {n} labels")
     groups = [(None, np.arange(n))] if by is None else _sorted_groups(groups_col)
+    from .sensitivity import parameters
+    try:
+        windows, caps = parameters(max_fpr, trim)
+    except (ValueError, TypeError) as exc:
+        raise InputError(str(exc)) from None
     results = []
     for k, (gname, idx) in enumerate(groups):
         sub = {}
@@ -73,7 +81,8 @@ def compare(table=None, *, label, score_a, score_b, eligible, weight=None, tier=
                 sub[key] = v[idx]
         try:
             res = run(sub, target_counts=target_counts, target_w=target_w, bootstrap=bootstrap,
-                      seed=seed, ap_share=ap_share, group_seed=seed if by is None else [seed, k])
+                      seed=seed, ap_share=ap_share, group_seed=seed if by is None else [seed, k],
+                      windows=windows, caps=caps)
         except InputError as e:
             if gname is None:
                 raise
@@ -93,6 +102,10 @@ def compare(table=None, *, label, score_a, score_b, eligible, weight=None, tier=
         "target_w": target_w, "bootstrap": int(bootstrap or 0), "seed": seed,
         "ap_share_option": ap_share, "source": source,
     }
+    if windows:
+        meta["max_fpr"] = windows
+    if caps:
+        meta["trim"] = caps
     return Result(results, summary, meta)
 
 

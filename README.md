@@ -9,7 +9,7 @@ Evaluation defined per query (MRR, Hits@k, per-user or per-topic metrics) is out
 
 ## Status
 
-Version 0.1.0, prototype (2 December 2026). The metric code is copied unchanged from the paper's post hoc average-precision check, where it had reproduced the reported AUROC values of all three domains. `validation/` reproduces the paper's tables through the command line (see below).
+Version 0.2.0 (13 December 2026). The original AUROC and AP implementations are unchanged. New sensitivity calculations use the same score thresholds. `validation/` reproduces the paper's tables through the command line.
 
 ## Install
 
@@ -83,7 +83,16 @@ It warns when the rows' share and the target's differ by 0.05 or more.
    - the regional term W(Δ<sub>U</sub> − Δ<sub>O</sub>) = Δ<sub>target</sub> − Δ<sub>O</sub>, together with c and the ratio Δ<sub>target</sub>/Δ<sub>O</sub>;
    - the paper's two prespecified labels: the four-way outcome (reversal, shrinkage, amplification or stable) and the ratio reading;
    - how much label error among the scored negatives would cancel the regional term.
-4. **Average precision** (`--ap` or `--ap-share PI`). AP at one positive share in O, U and the target, and G<sub>AP</sub> = ΔAP<sub>target</sub> − ΔAP<sub>O</sub>. AP is not linear in the negative mixture, so the interval, c\* and h apply to AUROC only.
+4. **Average precision** (`--ap` or `--ap-share PI`). Non-interpolated AP uses a single threshold for ties and a common positive share in O, U and the target. The AUROC identity, c\* and h remain specific to the full-area calculation here.
+
+## Score completion and deletion sensitivity
+
+Add `--ap-share 0.5 --max-fpr 0.01 --max-fpr 0.05 --trim 0 --trim 0.05 --trim 0.01,0.03` to a comparison. Python equivalents are `ap_share=.5, max_fpr=[.01,.05], trim=[0,.05,(.01,.03)]`. These are per-group analyses. Export all endpoints to JSON or TSV. Paired examples use A minus B throughout.
+
+- Supply target counts or W when the scored negatives do not reflect the target mix. With no U rows and no supplied target, W defaults to zero. Fix the positive share explicitly when comparing different samples.
+- `score_bounds` gives the raw partial area from zero to each FPR cutoff with linear ROC interpolation across ties, and AP at the specified share. A cutoff of one recovers full AUROC. These areas are unstandardised. Assign every excluded negative above all positives for A and below all positives for B to minimise the gap. Swap to maximise. This assumes unconstrained excluded scores and a fixed positive set. Endpoints can bound a discrete set with gaps.
+- `deletion.curve` removes up to floor(cap × n) whole controls from each region independently. Assign one common cap or two O,U caps in [0,1). Keep W and the positive reference set fixed. For each negative, subtract B's fraction of positives outranking it from A's, counting ties as one half. Trim either tail of the paired contributions. Negative weights must be equal and positive within each region. `eligible_only` allows arbitrary U scores. With scored U, `target` and `change` (target minus O) have separately optimised extrema. The first common cap allowing a tie or opposite sign is reported for each, or null if none suffices. This is a deterministic stress test of scored rows, without relabelling or estimation of the error rate. Signs within 1e−12 of zero are treated as ties.
+- With external counts or W and bootstrap intervals, `fixed_W_projection` maps the two endpoints l, u of the eligible AUROC difference interval to [(1−W)l−W, (1−W)u+W]. It inherits the coverage limitations of the eligible interval. There is no adjustment for uncertainty in W. It is separate from the deletion ranges.
 
 With `--weight`, the report also gives Δ<sub>O</sub> with unit weights, as sampled. The difference from the weighted Δ<sub>O</sub> is the second term of the paper's equation (2): the benchmark's weighting inside O.
 
@@ -126,6 +135,7 @@ python -m pytest -q tests
 ```
 
 - `test_metrics.py`: AUROC and AP against scikit-learn on weighted data with ties, at fixed positive shares and in mixtures.
+- `test_sensitivity.py`: score extremes, partial area at the feasibility threshold, paired deletions versus exhaustive enumeration, fixed-share projection and all three report formats.
 - `test_core.py`: the identity for Δ<sub>target</sub>, the interval endpoints and the boundary |Δ<sub>O</sub>| = W/(1 − W), where a tie is allowed, h, fixed W, weights as duplicated rows, rows left out, the spellings of eligibility, input errors, shared replicates, group seeds and redraws.
 - `test_cli.py`: files in and reports out (TSV, gzipped CSV and Parquet give one answer), groups, target counts, endpoints, the report at the boundary and just above it, exit code 2 on input errors, and output on a console that cannot print Unicode.
 

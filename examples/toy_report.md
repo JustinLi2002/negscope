@@ -38,7 +38,7 @@ Intervals: 95% percentiles of 500 bootstrap replicates over 200 clusters, 200 of
 - Δ_target/Δ_O = −0.57 (−1.09, −0.26).
 - Outcome under the paper's four-way rule: **reversal** (reversal if the signs differ and Δ_target's interval excludes zero; shrinkage if |Δ_target| ≤ |Δ_O|/2; amplification if |Δ_target| > |Δ_O| and c exceeds the half-width of Δ_O's interval; stable otherwise).
 - Reading under the paper's ratio rule: **reversal** (a reversal needs opposite signs with both intervals excluding zero; otherwise the ratio is read only when Δ_O's interval excludes zero).
-- Label error: if at most a share ε of each region's scored negatives were undetected positives, each AUROC could move by ε and the regional term by 4Wε, so cancelling the regional term needs ε above 3.9%.
+- Label error: if at most a share ε of each region's scored negatives were undetected positives, each AUROC could move by at most ε and the regional term by at most 4Wε. The implied lower bound on the common cap needed to cancel the change is approximately 3.87%.
 
 ### Average precision at a fixed positive share (π = 0.3302)
 
@@ -50,7 +50,28 @@ Intervals: 95% percentiles of 500 bootstrap replicates over 200 clusters, 200 of
 
 G_AP = ΔAP_target − ΔAP_O = −0.1859 (−0.2206, −0.1482).
 
-Every region keeps the same positives at the same share π. AP is not linear in the negative mixture, so the identification interval, c* and h above apply to AUROC only.
+Every region keeps the same positives at the same share π. AP uses score thresholds. The linear mixture identity, c* and h above apply to full AUROC only.
+
+### Unrestricted score completions
+
+| Metric | A − B on O | Possible target extremes | Measured target |
+|---|---:|---:|---:|
+| AP | +0.1365329 | [-0.6297877, +0.6864896] | -0.04941549 |
+| pAUC@0.01 | +0.0008405694 | [-0.0009126932, +0.002012133] | -2.099355e-05 |
+| pAUC@0.05 | +0.005417479 | [-0.01548133, +0.02184823] | -0.0008279665 |
+
+Extremes condition on positive and eligible scores. Raw partial areas use linear ROC interpolation up to the stated FPR. A strict partial-area ranking requires W below both the cutoff and one half. AP uses the specified share and groups ties.
+
+### Paired negative deletions at fixed W
+
+| O / U caps | Max rows O / U | Before scoring U | Measured target | Target minus O |
+|---|---|---|---|---|
+| 0.05 / 0.05 | 36 / 154 | [-0.8034291, +0.8334794] | [-0.08685217, -0.008000771] | [-0.1901584, -0.06391948] |
+
+Caps apply separately within regions. Positive labels stay fixed. These are separate extrema over whole-row deletions, not contamination estimates or sampling intervals.
+
+- First common cap allowing loss of the strict sign (target): 6.20355412% (at most 44 in O and 192 in U).
+- First common cap allowing loss of the strict sign (change): 11.11111111% (at most 80 in O and 343 in U).
 
 ### Notes
 
@@ -58,4 +79,4 @@ Every region keeps the same positives at the same share π. AP is not linear in 
 - The identification interval describes what the excluded region could change; it is not a confidence interval. Bootstrap intervals describe variability among the resampled units, not uncertainty about candidates that were never scored.
 - W ≤ 0.5 is not a certificate: below one half the size of the eligible-region gap still decides whether the ordering is identified.
 
-negscope 0.1.0; options: bootstrap=500, seed=7, ap_share_option=rows
+negscope 0.2.0; options: bootstrap=500, seed=7, ap_share_option=rows, max_fpr=(0.01, 0.05), trim=((0.05, 0.05),)

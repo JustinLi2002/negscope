@@ -10,5 +10,5 @@ set; per-query metrics are outside its scope.
 from .analysis import Result, compare
 from .core import Comparison, InputError
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 __all__ = ["compare", "Comparison", "Result", "InputError", "__version__"]

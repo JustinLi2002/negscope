@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "negscope"
-version = "0.1.0"
+version = "0.2.0"
 description = "Which model comparisons does a negative-eligibility rule leave open? Pooled AUROC with a fixed positive set."
 readme = "README.md"
 requires-python = ">=3.9"

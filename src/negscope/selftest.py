@@ -178,10 +178,20 @@ def check_errors(rng):
     return "missing eligibility for a negative, and a comparison without positives, are refused"
 
 
+def check_sensitivity(rng):
+    d = compare(label=[1,0,0,0,0], score_a=[1,0,0,2,2], score_b=[1,2,2,0,0],
+                eligible=[1,1,1,0,0], max_fpr=[.01,1], ap_share=.5, trim=.5).groups[0]
+    b = d["score_bounds"]
+    assert b["pAUC@0.01"]["lower"] == b["pAUC@1.0"]["lower"] == 0
+    assert b["AP"]["lower"] == 0 and b["AP"]["upper"] > 0
+    assert d["deletion"]["curve"][0]["change"] == [-1., -1.]
+    return "score extremes, tied ordering and paired control deletion agree on a boundary case"
+
+
 def run_all():
     rng = np.random.default_rng(20261202)
     checks = (check_metrics, check_identity, check_interval, check_boundary, check_h, check_bootstrap,
-              check_errors)
+              check_errors, check_sensitivity)
     for f in checks:
         print("ok  " + f(rng))
     print(f"negscope selftest: {len(checks)} groups of checks passed")

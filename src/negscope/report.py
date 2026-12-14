@@ -178,8 +178,9 @@ def _sections(res, meta):
     if W > 0:
         eps = abs(p["regional_term"]) / (4 * W)
         out.append(f"- Label error: if at most a share ε of each region's scored negatives were undetected "
-                   f"positives, each AUROC could move by ε and the regional term by 4Wε, so cancelling the "
-                   f"regional term needs ε above {num(100 * eps, 1)}%.")
+                   f"positives, each AUROC could move by at most ε and the regional term by at most 4Wε. "
+                   f"The implied lower bound on the common cap needed to cancel the change is "
+                   f"approximately {num(100 * eps, 2)}%.")
     out.append("")
     return out
 
@@ -198,8 +199,8 @@ def _ap(res, meta):
                 f"| Target | {num(p['AP_A_target'])} | {num(p['AP_B_target'])} | "
                 f"{num(p['dAP_target'], signed=True)} {iv(ci.get('dAP_target'))} |", "",
                 f"G_AP = ΔAP_target − ΔAP_O = {num(p['G_AP'], signed=True)} {iv(ci.get('G_AP'))}."]
-    out += ["", "Every region keeps the same positives at the same share π. AP is not linear in the negative "
-            "mixture, so the identification interval, c* and h above apply to AUROC only.", ""]
+    out += ["", "Every region keeps the same positives at the same share π. AP uses score thresholds. "
+            "The linear mixture identity, c* and h above apply to full AUROC only.", ""]
     return out
 
 
@@ -216,6 +217,43 @@ NOTES = [
 ]
 
 
+def _extra(g):
+    out = []
+    def limits(pair):
+        return "—" if pair is None else f"[{pair[0]:+.7g}, {pair[1]:+.7g}]"
+    if "fixed_W_projection" in g:
+        out += ["### Eligible sampling uncertainty and unrestricted U", "",
+                "Fixed-W projection of the 95% bootstrap interval for Δ_O: " +
+                limits(g["fixed_W_projection"]) + ". Coverage depends on the underlying bootstrap.", ""]
+    if "score_bounds" in g:
+        out += ["### Unrestricted score completions", "",
+                "| Metric | A − B on O | Possible target extremes | Measured target |",
+                "|---|---:|---:|---:|"]
+        for name, r in g["score_bounds"].items():
+            target = f"{r['D_target']:+.7g}" if "D_target" in r else "—"
+            out.append(f"| {name} | {r['D_O']:+.7g} | {limits((r['lower'],r['upper']))} | {target} |")
+        out += ["", "Extremes condition on positive and eligible scores. Raw partial areas use linear ROC "
+                "interpolation up to the stated FPR. A strict partial-area ranking requires W below both "
+                "the cutoff and one half. AP uses the specified share and groups ties.", ""]
+    if "deletion" in g:
+        d = g["deletion"]
+        out += ["### Paired negative deletions at fixed W", "",
+                "| O / U caps | Max rows O / U | Before scoring U | Measured target | Target minus O |",
+                "|---|---|---|---|---|"]
+        for r in d["curve"]:
+            n = "—" if r["k_U"] is None else r["k_U"]
+            out.append(f"| {r['cap_O']:.6g} / {r['cap_U']:.6g} | {r['k_O']} / {n} | "
+                       f"{limits(r['eligible_only'])} | {limits(r.get('target'))} | {limits(r.get('change'))} |")
+        out += ["", "Caps apply separately within regions. Positive labels stay fixed. These are separate "
+                "extrema over whole-row deletions, not contamination estimates or sampling intervals.", ""]
+        for name, hit in d.get("first_loss", {}).items():
+            val = "no such cap below 1" if hit is None else (
+                f"{hit['cap']:.8%} (at most {hit['k_O']} in O and {hit['k_U']} in U)")
+            out.append(f"- First common cap allowing loss of the strict sign ({name}): {val}.")
+        out.append("")
+    return out
+
+
 def markdown(result):
     meta = result.meta
     A, B = meta["name_a"], meta["name_b"]
@@ -227,7 +265,7 @@ def markdown(result):
     if len(groups) == 1:
         res = groups[0]
         out += ["## Denominators", ""] + _denominators(res, meta) + [""]
-        out += _sections(res, meta) + _ap(res, meta)
+        out += _sections(res, meta) + _ap(res, meta) + _extra(res)
     else:
         by = meta["columns"].get("by")
         measured = all("D_target" in g["point"] for g in groups)
@@ -258,7 +296,7 @@ def markdown(result):
             out.append("")
         for g in groups:
             out += [f"## Group {by} = {g['group']}", ""] + _denominators(g, meta) + [""]
-            out += _sections(g, meta) + _ap(g, meta)
+            out += _sections(g, meta) + _ap(g, meta) + _extra(g)
     out += NOTES
     out.append(f"negscope {version()}; options: " + ", ".join(
         f"{k}={v}" for k, v in meta.items() if k not in ("columns", "source", "name_a", "name_b") and v is not None))
@@ -269,8 +307,31 @@ def _cell(x):
     if x is None:
         return ""
     if isinstance(x, float):
-        return "" if math.isnan(x) else repr(x)
+        return "" if math.isnan(x) else repr(float(x))
     return str(x)
+
+
+def _flat(g):
+    out = {}
+    def bounds(prefix, pair):
+        out[prefix + "_min"], out[prefix + "_max"] = pair
+    if "fixed_W_projection" in g:
+        bounds("fixed_W_projection", g["fixed_W_projection"])
+    for key, r in g.get("score_bounds", {}).items():
+        for field in ("D_O", "lower", "upper", "D_target", "W_ceiling"):
+            if field in r:
+                out[key + "_" + field] = r[field]
+    for i, row in enumerate(g.get("deletion", {}).get("curve", [])):
+        for k, v in row.items():
+            key = f"trim{i}_{k}"
+            if isinstance(v, list):
+                bounds(key, v)
+            else:
+                out[key] = v
+    for name, hit in g.get("deletion", {}).get("first_loss", {}).items():
+        for k in ("cap", "k_O", "k_U"):
+            out[f"loss_{name}_{k}"] = hit[k] if hit else None
+    return out
 
 
 def tsv(result):
@@ -283,7 +344,8 @@ def tsv(result):
     for k in keys:
         head += [k, k + "_lo", k + "_hi"]
     head += ["sign_persists", "outcome", "reading", "ap_share"]
-    lines = ["\t".join(head)]
+    extras = list(dict.fromkeys(k for _, r in rows for k in _flat(r)))
+    lines = ["\t".join(head + extras)]
     for name, r in rows:
         den = r.get("denominators", {})
         cells = [_cell(name), meta["name_a"], meta["name_b"], _cell(den.get("n_pos")), _cell(den.get("n_O")),
@@ -293,5 +355,6 @@ def tsv(result):
             cells += [_cell(r["point"].get(k)), _cell(ci[0]), _cell(ci[1])]
         cells += [_cell(r.get("sign_persists")), _cell(r.get("outcome")), _cell(r.get("reading")),
                   _cell(r.get("ap_share"))]
-        lines.append("\t".join(cells))
+        more = _flat(r)
+        lines.append("\t".join(cells + [_cell(more.get(k)) for k in extras]))
     return "\n".join(lines) + "\n"

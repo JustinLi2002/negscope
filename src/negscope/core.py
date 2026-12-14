@@ -272,7 +272,7 @@ class Comparison:
         self.target_counts = None
         if target_counts is not None:
             n_elig, n_excl = (float(x) for x in target_counts)
-            if n_elig < 0 or n_excl < 0 or n_elig + n_excl <= 0:
+            if not np.isfinite(n_elig + n_excl) or n_elig < 0 or n_excl < 0 or n_elig + n_excl <= 0:
                 raise InputError("target counts must be non-negative and not both zero")
             if n_elig == 0:
                 raise InputError("the target has no eligible negatives (W = 1): Delta_O is undefined")
@@ -440,7 +440,7 @@ def summarize(point, reps):
 
 
 def run(cols, *, target_counts=None, target_w=None, bootstrap=0, seed=1, ap_share=None,
-        rng=None, group_seed=None):
+        rng=None, group_seed=None, windows=(), caps=()):
     """One comparison from a dict of columns; returns a result dict.
 
     cols: label, score_a, score_b, eligible and optionally weight, tier, cluster,
@@ -474,6 +474,11 @@ def run(cols, *, target_counts=None, target_w=None, bootstrap=0, seed=1, ap_shar
         res["bootstrap"] = {"replicates": int(bootstrap), "redraws": int(redraws),
                             "scheme": cmp_.scheme}
     res["_reps"] = reps
+    from .sensitivity import extend
+    try:
+        extend(res, cmp_, windows, caps)
+    except ValueError as exc:
+        raise InputError(str(exc)) from None
     return res
 
 

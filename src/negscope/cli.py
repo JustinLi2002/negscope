@@ -63,6 +63,8 @@ def parser():
     a = c.add_argument_group("average precision")
     a.add_argument("--ap", action="store_true", help="add AP at the positive share of the scored rows")
     a.add_argument("--ap-share", type=float, help="add AP at this positive share")
+    a.add_argument("--max-fpr", type=float, action="append", help="raw partial ROC area up to this FPR (repeatable)")
+    a.add_argument("--trim", action="append", metavar="CAP", help="AUROC deletion cap, e.g. 0.05 or 0.01,0.05 for O,U (repeatable)")
     o = c.add_argument_group("output")
     o.add_argument("--name-a", help="display name of model A (default: its column)")
     o.add_argument("--name-b", help="display name of model B")
@@ -95,7 +97,8 @@ def main(argv=None):
                       endpoints=tuple(args.endpoints) if args.endpoints else None, by=args.by,
                       target_counts=args.target_counts, target_w=args.target_w, bootstrap=boot,
                       seed=args.seed, ap_share=ap, name_a=args.name_a or args.score_a,
-                      name_b=args.name_b or args.score_b, source=os.path.basename(args.table))
+                      name_b=args.name_b or args.score_b, source=os.path.basename(args.table),
+                      max_fpr=args.max_fpr, trim=args.trim)
     except (InputError, OSError) as e:
         say(f"negscope: {e}", sys.stderr)
         return 2
